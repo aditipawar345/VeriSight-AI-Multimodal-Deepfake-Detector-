@@ -1,5 +1,5 @@
 """
-Phase 7, Item 3: Production Inference Module.
+Multimodal Media Assessment Inference Module.
 
 Provides:
   - predict(video_path: str) -> dict
@@ -10,11 +10,11 @@ Execution Steps:
   2. Normalize video via src.pipeline.preprocess.normalize_video (256x256, 25fps, H.264, 16kHz loudnorm)
   3. Extract Audio (32 features), Video (8 features, capped at 450 frames), and Text (8 features)
   4. Evaluate reliability checks:
-     - No audio track or silent audio -> verdict "inconclusive", reason "no speech to analyze"
-     - Face tracked in < 50% of frames or < 30 frames -> verdict "inconclusive", reason "insufficient face tracking"
-     - Whisper returns empty transcript -> verdict "inconclusive", reason "empty speech transcript"
-     - Model confidence within abstain margin -> verdict "inconclusive", reason "model confidence within abstain band"
-  5. Compute final verdict ("likely_fake" | "likely_real" | "inconclusive") and per-modality scores.
+     - Face tracking is below 50% of analysed frames
+     - Speech is under 3 seconds
+     - There is no audio track
+     - Transcript is empty
+  5. Compute label ('flagged' | 'not_flagged' | 'cannot_assess') and per-modality scores.
 """
 
 import os
@@ -46,7 +46,10 @@ from src.audit.extract_transcoded_features import (
     audio_feature_names, extract_audio_features, extract_text_features,
     TEXT_FEAT_NAMES, VIDEO_HEADER, MFCC_SR, SR, N_MFCC
 )
-from src.phase8.task5_syncnet import SyncNetFeatureExtractor
+try:
+    from src.phase8.task5_syncnet import SyncNetFeatureExtractor
+except Exception:
+    SyncNetFeatureExtractor = None
 
 # Global caches for loaded models
 _FINAL_MODEL = None
@@ -106,7 +109,7 @@ def build_landmarker():
 
 def predict(video_path: str) -> dict:
     """
-    Run full end-to-end deepfake detection on an MP4 video clip.
+    Run full end-to-end media assessment on an MP4 video clip.
     Returns structured prediction dictionary with reliability audit, reasons, and per-modality scores.
     """
     start_total_time = time.time()
@@ -120,9 +123,6 @@ def predict(video_path: str) -> dict:
 
     model, meta, whisper_model, audio_clf, video_clf, text_clf, syncnet_extractor = get_loaded_models()
     optimal_th = meta["decision_policy"]["optimal_threshold"]
-    abstain_margin = meta["decision_policy"]["abstain_margin"]
-    inconclusive_low = optimal_th - abstain_margin
-    inconclusive_high = optimal_th + abstain_margin
 
     temp_dir = tempfile.mkdtemp(prefix="deepfake_inference_")
     try:
@@ -201,16 +201,23 @@ def predict(video_path: str) -> dict:
         # Step 4: Whisper transcription & NLP text features
         t0 = time.time()
         transcript_text = ""
+        speech_duration_s = 0.0
         txt_feats = [0.0] * len(TEXT_FEAT_NAMES)
         if has_speech and has_audio:
             try:
                 audio_arr = librosa.load(wav_path, sr=SR, mono=True)[0].astype(np.float32)
                 res_w = whisper_model.transcribe(audio_arr, language="en", fp16=False)
                 transcript_text = res_w.get("text", "").strip()
+                segs = res_w.get("segments", [])
+                if segs:
+                    speech_duration_s = sum(float(s.get("end", 0.0)) - float(s.get("start", 0.0)) for s in segs)
+                else:
+                    speech_duration_s = duration_s if transcript_text else 0.0
                 if transcript_text:
                     txt_feats = extract_text_features(transcript_text)
             except Exception:
                 transcript_text = ""
+                speech_duration_s = 0.0
         timings["transcription_nlp_s"] = round(time.time() - t0, 3)
 
         # Reliability Audit
@@ -219,23 +226,28 @@ def predict(video_path: str) -> dict:
             "frames_analyzed": total_frames,
             "frames_with_face": frames_with_face,
             "has_speech": has_speech,
+            "speech_duration_s": round(speech_duration_s, 2),
             "duration_s": round(duration_s, 2)
         }
 
         reasons = []
         is_reliable = True
 
-        if not has_audio or not has_speech:
+        if not has_audio:
             is_reliable = False
-            reasons.append("no speech to analyze (silent or missing audio track)")
+            reasons.append("there is no audio track")
 
-        if face_tracked_ratio < 0.50 or frames_with_face < 30:
+        if face_tracked_ratio < 0.50:
             is_reliable = False
-            reasons.append(f"insufficient face tracking (tracked {frames_with_face}/{total_frames} frames = {face_tracked_ratio*100:.1f}%)")
+            reasons.append("face tracking is below 50% of analysed frames")
 
-        if not transcript_text:
+        if has_audio and speech_duration_s < 3.0:
             is_reliable = False
-            reasons.append("empty speech transcript (no decipherable English words detected by Whisper)")
+            reasons.append("speech is under 3 seconds")
+
+        if not transcript_text or not transcript_text.strip():
+            is_reliable = False
+            reasons.append("transcript is empty")
 
         reliability["is_reliable"] = is_reliable
 
@@ -265,7 +277,7 @@ def predict(video_path: str) -> dict:
         sync_offset = 0
         if syncnet_extractor is not None and has_audio:
             try:
-                sync_res = syncnet_extractor.extract_sync_features(str(norm_path))
+                sync_res = syncnet_extractor.extract_sync_features(str(norm_mp4))
                 sync_conf = sync_res.get("sync_confidence", 0.0)
                 sync_offset = sync_res.get("sync_offset_frames", 0)
             except Exception:
@@ -314,19 +326,16 @@ def predict(video_path: str) -> dict:
         else:
             per_modality_scores["text_p_fake"] = None
 
-        # Check abstain margin around threshold
+        # Determine label based on frozen threshold
         if is_reliable:
-            if inconclusive_low <= p_fake <= inconclusive_high:
-                verdict = "inconclusive"
-                reasons.append(f"model probability ({p_fake*100:.1f}%) within abstain margin [{inconclusive_low*100:.1f}%, {inconclusive_high*100:.1f}%] around decision threshold {optimal_th*100:.1f}%")
-            elif p_fake > optimal_th:
-                verdict = "likely_fake"
-                reasons.append(f"multimodal fusion score ({p_fake*100:.1f}%) exceeded fake threshold ({optimal_th*100:.1f}%)")
+            if p_fake >= optimal_th:
+                verdict = "flagged"
+                reasons.append(f"Score ({p_fake*100:.1f}%) is at or above the decision threshold ({optimal_th*100:.1f}%)")
             else:
-                verdict = "likely_real"
-                reasons.append(f"multimodal fusion score ({p_fake*100:.1f}%) below fake threshold ({optimal_th*100:.1f}%)")
+                verdict = "not_flagged"
+                reasons.append(f"Score ({p_fake*100:.1f}%) is below the decision threshold ({optimal_th*100:.1f}%)")
         else:
-            verdict = "inconclusive"
+            verdict = "cannot_assess"
 
         timings["total_pipeline_s"] = round(time.time() - start_total_time, 3)
 
@@ -338,12 +347,8 @@ def predict(video_path: str) -> dict:
             "reasons": reasons,
             "transcript": transcript_text,
             "timings_s": timings,
-            "model_version": meta.get("model_version", "6.0-syncnet-production"),
-            "limitations": meta.get("limitations", [
-                "Evaluated on 256x256 25fps standardized media; un-normalized files must be transcoded.",
-                "Visual features rely on 2D lip kinematics and frozen SyncNet spatio-temporal audio-visual alignment.",
-                "Inconclusive verdicts require manual human forensic verification."
-            ])
+            "model_version": meta.get("model_version", "6.0-standardized"),
+            "disclaimer": "This shows what the model used, not what is true about this video. Not checked: audio-visual sync, generator identity, image-only edits, footage without a visible speaking face."
         }
 
     finally:
@@ -353,7 +358,7 @@ def predict(video_path: str) -> dict:
             shutil.rmtree(temp_dir, ignore_errors=True)
 
 def main():
-    parser = argparse.ArgumentParser(description="Predict deepfake status of an MP4 video clip")
+    parser = argparse.ArgumentParser(description="Evaluate multimodal media status of an MP4 video clip")
     parser.add_argument("video_path", type=str, help="Path to input MP4 video file")
     args = parser.parse_args()
 

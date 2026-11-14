@@ -1,5 +1,5 @@
 """
-Phase 7, Item 4: FastAPI Service (Thin Wrapper over src.pipeline.predict).
+FastAPI Service (Thin Wrapper over src.pipeline.predict).
 
 Endpoints:
   GET  /health  -> Healthcheck & model metadata summary from final_model_meta.json
@@ -20,7 +20,7 @@ from src.config import FINAL_META_PATH
 from src.pipeline.predict import predict, get_loaded_models
 
 # Load models and meta at startup
-print("Initializing FastAPI Deepfake Detection Service...")
+print("Initializing FastAPI Media Assessment Service...")
 try:
     get_loaded_models()
     print("Core models and pipeline initialized successfully.")
@@ -28,9 +28,9 @@ except Exception as e:
     print(f"WARNING: Pipeline warmup delayed or encountered: {e}")
 
 app = FastAPI(
-    title="Multimodal Deepfake Detector API",
-    description="Production API with standardized preprocessing, 48-feature fusion, and abstain margin.",
-    version="5.0"
+    title="Multimodal Media Assessment API",
+    description="API for multimodal media assessment using acoustics, kinematics, and linguistics.",
+    version="6.0"
 )
 
 app.add_middleware(
@@ -54,12 +54,11 @@ def health():
             pass
     return {
         "status": "ok",
-        "service": "deepfake-detector",
-        "model_version": meta.get("model_version", "5.0-standardized-production"),
+        "service": "media-assessment-service",
+        "model_version": meta.get("model_version", "6.0-standardized"),
         "features_active": meta.get("features", {}).get("selected_feature_count", 48),
-        "decision_threshold": meta.get("decision_policy", {}).get("optimal_threshold", 0.54),
-        "abstain_margin": meta.get("decision_policy", {}).get("abstain_margin", 0.10),
-        "metadata": meta
+        "decision_threshold": meta.get("decision_policy", {}).get("optimal_threshold", 0.50),
+        "disclaimer": "This shows what the model used, not what is true about this video. Not checked: audio-visual sync, generator identity, image-only edits, footage without a visible speaking face."
     }
 
 @app.post("/predict")
@@ -108,4 +107,3 @@ async def api_predict(file: UploadFile = File(...)):
     finally:
         if os.path.exists(tmp_dir):
             shutil.rmtree(tmp_dir, ignore_errors=True)
-

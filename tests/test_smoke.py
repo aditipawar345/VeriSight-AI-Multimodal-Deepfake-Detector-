@@ -52,7 +52,7 @@ class TestProductionSmoke(unittest.TestCase):
         latency = time.time() - t0
 
         self.assertIsInstance(res, dict)
-        self.assertIn(res["verdict"], {"likely_fake", "likely_real", "inconclusive"})
+        self.assertIn(res["verdict"], {"flagged", "not_flagged", "cannot_assess"})
         self.assertGreaterEqual(res["p_fake"], 0.0)
         self.assertLessEqual(res["p_fake"], 1.0)
         self.assertIn("reliability", res)
@@ -83,7 +83,7 @@ class TestProductionSmoke(unittest.TestCase):
 
         try:
             res = predict(test_silent_path)
-            self.assertEqual(res["verdict"], "inconclusive")
+            self.assertEqual(res["verdict"], "cannot_assess")
             self.assertFalse(res["reliability"]["is_reliable"])
             self.assertTrue(any("speech" in r.lower() or "face" in r.lower() for r in res["reasons"]))
         finally:
