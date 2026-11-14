@@ -1,0 +1,10 @@
+﻿venv/
+__pycache__/
+*.mp4
+*.mov
+*.mkv
+*.wav
+data/audio_visual/
+data/original_sequences/
+data/manipulated_sequences/
+data/in_the_wild_real/

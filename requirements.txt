@@ -1,0 +1,29 @@
+# Multimodal Deepfake Detector - Pinned Production Dependencies
+# Python >= 3.10
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.5
+scikit-learn==1.9.0
+joblib==1.5.3
+
+# Audio processing
+librosa==0.11.0
+soundfile==0.14.0
+
+# Video processing
+opencv-python==5.0.0.93
+moviepy==2.2.1
+imageio-ffmpeg==0.6.0
+mediapipe==1.0.0
+
+# Speech / NLP transcription
+openai-whisper==20250625
+torch==2.13.0
+torchaudio==2.11.0
+
+# Web API & Dashboard
+fastapi==0.141.1
+uvicorn==0.52.1
+python-multipart==0.0.32
+requests==2.34.2
+streamlit==1.63.0

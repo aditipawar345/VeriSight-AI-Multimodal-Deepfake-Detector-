@@ -1,0 +1,364 @@
+"""
+Phase 7, Item 3: Production Inference Module.
+
+Provides:
+  - predict(video_path: str) -> dict
+  - CLI: python -m src.pipeline.predict <video_path>
+
+Execution Steps:
+  1. Validate file (readable, non-empty)
+  2. Normalize video via src.pipeline.preprocess.normalize_video (256x256, 25fps, H.264, 16kHz loudnorm)
+  3. Extract Audio (32 features), Video (8 features, capped at 450 frames), and Text (8 features)
+  4. Evaluate reliability checks:
+     - No audio track or silent audio -> verdict "inconclusive", reason "no speech to analyze"
+     - Face tracked in < 50% of frames or < 30 frames -> verdict "inconclusive", reason "insufficient face tracking"
+     - Whisper returns empty transcript -> verdict "inconclusive", reason "empty speech transcript"
+     - Model confidence within abstain margin -> verdict "inconclusive", reason "model confidence within abstain band"
+  5. Compute final verdict ("likely_fake" | "likely_real" | "inconclusive") and per-modality scores.
+"""
+
+import os
+import sys
+import time
+import json
+import tempfile
+import argparse
+from pathlib import Path
+
+import cv2
+import librosa
+import numpy as np
+import joblib
+import whisper
+import mediapipe as mp
+from mediapipe.tasks import python as mp_python
+from mediapipe.tasks.python import vision as mp_vision
+from moviepy import VideoFileClip
+
+from src.config import (
+    FINAL_MODEL_PATH, FINAL_META_PATH, FACE_LANDMARKER_PATH,
+    AUDIO_MODEL_PATH, VIDEO_MODEL_PATH, TEXT_MODEL_PATH
+)
+from src.pipeline.preprocess import normalize_video
+from src.video.extract_features import LIP_LANDMARK_INDICES, compute_mar
+from src.video.train_classifier import build_feature_vector, FEATURE_NAMES
+from src.audit.extract_transcoded_features import (
+    audio_feature_names, extract_audio_features, extract_text_features,
+    TEXT_FEAT_NAMES, VIDEO_HEADER, MFCC_SR, SR, N_MFCC
+)
+from src.phase8.task5_syncnet import SyncNetFeatureExtractor
+
+# Global caches for loaded models
+_FINAL_MODEL = None
+_FINAL_META = None
+_WHISPER_MODEL = None
+_AUDIO_CLF = None
+_VIDEO_CLF = None
+_TEXT_CLF = None
+_SYNCNET_EXTRACTOR = None
+
+def get_loaded_models():
+    global _FINAL_MODEL, _FINAL_META, _WHISPER_MODEL, _AUDIO_CLF, _VIDEO_CLF, _TEXT_CLF, _SYNCNET_EXTRACTOR
+    if _FINAL_MODEL is None:
+        if not os.path.exists(FINAL_MODEL_PATH):
+            raise FileNotFoundError(f"Model file not found: {FINAL_MODEL_PATH}")
+        _FINAL_MODEL = joblib.load(FINAL_MODEL_PATH)
+    if _FINAL_META is None:
+        if not os.path.exists(FINAL_META_PATH):
+            raise FileNotFoundError(f"Metadata file not found: {FINAL_META_PATH}")
+        with open(FINAL_META_PATH, "r", encoding="utf-8") as f:
+            _FINAL_META = json.load(f)
+    if _WHISPER_MODEL is None:
+        _WHISPER_MODEL = whisper.load_model("base")
+    if _AUDIO_CLF is None and os.path.exists(AUDIO_MODEL_PATH):
+        try:
+            _AUDIO_CLF = joblib.load(AUDIO_MODEL_PATH)
+        except Exception:
+            _AUDIO_CLF = None
+    if _VIDEO_CLF is None and os.path.exists(VIDEO_MODEL_PATH):
+        try:
+            _VIDEO_CLF = joblib.load(VIDEO_MODEL_PATH)
+        except Exception:
+            _VIDEO_CLF = None
+    if _TEXT_CLF is None and os.path.exists(TEXT_MODEL_PATH):
+        try:
+            _TEXT_CLF = joblib.load(TEXT_MODEL_PATH)
+        except Exception:
+            _TEXT_CLF = None
+    if _SYNCNET_EXTRACTOR is None:
+        try:
+            _SYNCNET_EXTRACTOR = SyncNetFeatureExtractor()
+        except Exception:
+            _SYNCNET_EXTRACTOR = None
+    return _FINAL_MODEL, _FINAL_META, _WHISPER_MODEL, _AUDIO_CLF, _VIDEO_CLF, _TEXT_CLF, _SYNCNET_EXTRACTOR
+
+def build_landmarker():
+    base = mp_python.BaseOptions(model_asset_path=str(FACE_LANDMARKER_PATH))
+    opts = mp_vision.FaceLandmarkerOptions(
+        base_options=base,
+        running_mode=mp_vision.RunningMode.VIDEO,
+        num_faces=1,
+        min_face_detection_confidence=0.5,
+        min_face_presence_confidence=0.5,
+        min_tracking_confidence=0.5,
+    )
+    return mp_vision.FaceLandmarker.create_from_options(opts)
+
+def predict(video_path: str) -> dict:
+    """
+    Run full end-to-end deepfake detection on an MP4 video clip.
+    Returns structured prediction dictionary with reliability audit, reasons, and per-modality scores.
+    """
+    start_total_time = time.time()
+    timings = {}
+
+    v_path = Path(video_path).resolve()
+    if not v_path.exists():
+        raise FileNotFoundError(f"File not found: {v_path}")
+    if v_path.stat().st_size == 0:
+        raise ValueError(f"File is empty: {v_path}")
+
+    model, meta, whisper_model, audio_clf, video_clf, text_clf, syncnet_extractor = get_loaded_models()
+    optimal_th = meta["decision_policy"]["optimal_threshold"]
+    abstain_margin = meta["decision_policy"]["abstain_margin"]
+    inconclusive_low = optimal_th - abstain_margin
+    inconclusive_high = optimal_th + abstain_margin
+
+    temp_dir = tempfile.mkdtemp(prefix="deepfake_inference_")
+    try:
+        # Step 1: Normalization
+        t0 = time.time()
+        norm_mp4 = os.path.join(temp_dir, "normalized.mp4")
+        normalize_video(str(v_path), norm_mp4)
+        timings["normalization_s"] = round(time.time() - t0, 3)
+
+        # Step 2: Extract audio track
+        t0 = time.time()
+        wav_path = os.path.join(temp_dir, "audio.wav")
+        has_audio = False
+        try:
+            clip = VideoFileClip(norm_mp4)
+            duration_s = float(clip.duration) if clip.duration else 0.0
+            if clip.audio is not None:
+                clip.audio.write_audiofile(wav_path, logger=None)
+                has_audio = os.path.exists(wav_path) and os.path.getsize(wav_path) > 1000
+            clip.close()
+        except Exception:
+            duration_s = 0.0
+
+        timings["audio_extraction_s"] = round(time.time() - t0, 3)
+
+        # Audio features
+        aud_feats = None
+        has_speech = False
+        if has_audio:
+            aud_feats = extract_audio_features(wav_path)
+            if aud_feats is not None:
+                # check if audio is silence
+                rms_mean = aud_feats[-2]
+                if rms_mean > 0.001:
+                    has_speech = True
+
+        # Step 3: Video kinematics (FaceLandmarker, cap at 450 frames = 18s at 25fps)
+        t0 = time.time()
+        cap = cv2.VideoCapture(norm_mp4)
+        fps = cap.get(cv2.CAP_PROP_FPS) or 25.0
+        dt = 1000.0 / fps
+        total_frames = 0
+        frames_with_face = 0
+        ts = 0.0
+        lm = build_landmarker()
+
+        vid_csv_path = os.path.join(temp_dir, "video_features.csv")
+        import csv
+        with open(vid_csv_path, "w", newline="") as f:
+            writer = csv.writer(f)
+            writer.writerow(VIDEO_HEADER)
+            while cap.isOpened() and total_frames < 450:
+                ret, frame = cap.read()
+                if not ret:
+                    break
+                total_frames += 1
+                rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+                img = mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb)
+                res = lm.detect_for_video(img, int(ts))
+                if res.face_landmarks:
+                    frames_with_face += 1
+                    pts = res.face_landmarks[0]
+                    mar = compute_mar(pts)
+                    xs = [pts[i].x for i in LIP_LANDMARK_INDICES]
+                    ys = [pts[i].y for i in LIP_LANDMARK_INDICES]
+                    writer.writerow([total_frames, round(ts, 1), round(mar, 5)] + xs + ys)
+                ts += dt
+
+        cap.release()
+        lm.close()
+        timings["video_kinematics_s"] = round(time.time() - t0, 3)
+
+        face_tracked_ratio = frames_with_face / total_frames if total_frames > 0 else 0.0
+        vid_feats = build_feature_vector(vid_csv_path) if frames_with_face >= 10 else None
+
+        # Step 4: Whisper transcription & NLP text features
+        t0 = time.time()
+        transcript_text = ""
+        txt_feats = [0.0] * len(TEXT_FEAT_NAMES)
+        if has_speech and has_audio:
+            try:
+                audio_arr = librosa.load(wav_path, sr=SR, mono=True)[0].astype(np.float32)
+                res_w = whisper_model.transcribe(audio_arr, language="en", fp16=False)
+                transcript_text = res_w.get("text", "").strip()
+                if transcript_text:
+                    txt_feats = extract_text_features(transcript_text)
+            except Exception:
+                transcript_text = ""
+        timings["transcription_nlp_s"] = round(time.time() - t0, 3)
+
+        # Reliability Audit
+        reliability = {
+            "face_tracked_ratio": round(face_tracked_ratio, 3),
+            "frames_analyzed": total_frames,
+            "frames_with_face": frames_with_face,
+            "has_speech": has_speech,
+            "duration_s": round(duration_s, 2)
+        }
+
+        reasons = []
+        is_reliable = True
+
+        if not has_audio or not has_speech:
+            is_reliable = False
+            reasons.append("no speech to analyze (silent or missing audio track)")
+
+        if face_tracked_ratio < 0.50 or frames_with_face < 30:
+            is_reliable = False
+            reasons.append(f"insufficient face tracking (tracked {frames_with_face}/{total_frames} frames = {face_tracked_ratio*100:.1f}%)")
+
+        if not transcript_text:
+            is_reliable = False
+            reasons.append("empty speech transcript (no decipherable English words detected by Whisper)")
+
+        reliability["is_reliable"] = is_reliable
+
+        # Prepare feature vector for model
+        aud_names = [f"aud_{name}" for name in audio_feature_names()]
+        vid_names = [f"vid_{name}" for name in FEATURE_NAMES]
+        txt_names = [f"txt_{name}" for name in TEXT_FEAT_NAMES]
+
+        feature_map = {}
+        if aud_feats:
+            for k, v in zip(aud_names, aud_feats):
+                feature_map[k] = v
+        else:
+            for k in aud_names:
+                feature_map[k] = 0.0
+
+        if vid_feats:
+            for k, v in zip(vid_names, vid_feats):
+                feature_map[k] = v
+        else:
+            for k in vid_names:
+                feature_map[k] = 0.0
+
+        # SyncNet Audio-Visual Consistency
+        t0 = time.time()
+        sync_conf = 0.0
+        sync_offset = 0
+        if syncnet_extractor is not None and has_audio:
+            try:
+                sync_res = syncnet_extractor.extract_sync_features(str(norm_path))
+                sync_conf = sync_res.get("sync_confidence", 0.0)
+                sync_offset = sync_res.get("sync_offset_frames", 0)
+            except Exception:
+                sync_conf = 0.0
+                sync_offset = 0
+        timings["syncnet_av_s"] = round(time.time() - t0, 3)
+
+        for k, v in zip(txt_names, txt_feats):
+            feature_map[k] = v
+
+        feature_map["sync_confidence"] = sync_conf
+        feature_map["sync_offset_frames"] = sync_offset
+
+        active_feature_order = meta["features"]["feature_names"]
+        vector = [feature_map.get(fn, 0.0) for fn in active_feature_order]
+
+        # Model Inference
+        t0 = time.time()
+        probs = model.predict_proba([vector])[0]
+        p_fake = float(probs[1])
+        timings["model_inference_s"] = round(time.time() - t0, 4)
+
+        # Unimodal scores
+        per_modality_scores = {}
+        if audio_clf and aud_feats:
+            try:
+                per_modality_scores["audio_p_fake"] = round(float(audio_clf.predict_proba([aud_feats])[0][1]), 3)
+            except Exception:
+                per_modality_scores["audio_p_fake"] = None
+        else:
+            per_modality_scores["audio_p_fake"] = None
+
+        if video_clf and vid_feats:
+            try:
+                per_modality_scores["video_p_fake"] = round(float(video_clf.predict_proba([vid_feats])[0][1]), 3)
+            except Exception:
+                per_modality_scores["video_p_fake"] = None
+        else:
+            per_modality_scores["video_p_fake"] = None
+
+        if text_clf and txt_feats and any(x > 0 for x in txt_feats):
+            try:
+                per_modality_scores["text_p_fake"] = round(float(text_clf.predict_proba([txt_feats])[0][1]), 3)
+            except Exception:
+                per_modality_scores["text_p_fake"] = None
+        else:
+            per_modality_scores["text_p_fake"] = None
+
+        # Check abstain margin around threshold
+        if is_reliable:
+            if inconclusive_low <= p_fake <= inconclusive_high:
+                verdict = "inconclusive"
+                reasons.append(f"model probability ({p_fake*100:.1f}%) within abstain margin [{inconclusive_low*100:.1f}%, {inconclusive_high*100:.1f}%] around decision threshold {optimal_th*100:.1f}%")
+            elif p_fake > optimal_th:
+                verdict = "likely_fake"
+                reasons.append(f"multimodal fusion score ({p_fake*100:.1f}%) exceeded fake threshold ({optimal_th*100:.1f}%)")
+            else:
+                verdict = "likely_real"
+                reasons.append(f"multimodal fusion score ({p_fake*100:.1f}%) below fake threshold ({optimal_th*100:.1f}%)")
+        else:
+            verdict = "inconclusive"
+
+        timings["total_pipeline_s"] = round(time.time() - start_total_time, 3)
+
+        return {
+            "verdict": verdict,
+            "p_fake": round(p_fake, 4),
+            "per_modality_scores": per_modality_scores,
+            "reliability": reliability,
+            "reasons": reasons,
+            "transcript": transcript_text,
+            "timings_s": timings,
+            "model_version": meta.get("model_version", "6.0-syncnet-production"),
+            "limitations": meta.get("limitations", [
+                "Evaluated on 256x256 25fps standardized media; un-normalized files must be transcoded.",
+                "Visual features rely on 2D lip kinematics and frozen SyncNet spatio-temporal audio-visual alignment.",
+                "Inconclusive verdicts require manual human forensic verification."
+            ])
+        }
+
+    finally:
+        # Guarantee cleanup of temporary working directory
+        if os.path.exists(temp_dir):
+            import shutil
+            shutil.rmtree(temp_dir, ignore_errors=True)
+
+def main():
+    parser = argparse.ArgumentParser(description="Predict deepfake status of an MP4 video clip")
+    parser.add_argument("video_path", type=str, help="Path to input MP4 video file")
+    args = parser.parse_args()
+
+    res = predict(args.video_path)
+    print(json.dumps(res, indent=2))
+
+if __name__ == "__main__":
+    main()

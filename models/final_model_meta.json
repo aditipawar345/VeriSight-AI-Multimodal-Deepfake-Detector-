@@ -1,0 +1,133 @@
+{
+  "model_version": "6.0-syncnet-regularized-production",
+  "training_date": "2026-10-14 00:13:36",
+  "features": {
+    "selected_feature_count": 50,
+    "feature_names": [
+      "aud_mfcc0_mean",
+      "aud_mfcc1_mean",
+      "aud_mfcc2_mean",
+      "aud_mfcc3_mean",
+      "aud_mfcc4_mean",
+      "aud_mfcc5_mean",
+      "aud_mfcc6_mean",
+      "aud_mfcc7_mean",
+      "aud_mfcc8_mean",
+      "aud_mfcc9_mean",
+      "aud_mfcc10_mean",
+      "aud_mfcc11_mean",
+      "aud_mfcc12_mean",
+      "aud_mfcc0_std",
+      "aud_mfcc1_std",
+      "aud_mfcc2_std",
+      "aud_mfcc3_std",
+      "aud_mfcc4_std",
+      "aud_mfcc5_std",
+      "aud_mfcc6_std",
+      "aud_mfcc7_std",
+      "aud_mfcc8_std",
+      "aud_mfcc9_std",
+      "aud_mfcc10_std",
+      "aud_mfcc11_std",
+      "aud_mfcc12_std",
+      "aud_centroid_mean",
+      "aud_centroid_std",
+      "aud_zcr_mean",
+      "aud_zcr_std",
+      "aud_rms_mean",
+      "aud_rms_std",
+      "vid_mar_mean",
+      "vid_mar_std",
+      "vid_mar_min",
+      "vid_mar_max",
+      "vid_mar_range",
+      "vid_mar_median",
+      "vid_mar_frame_diff_mean",
+      "vid_lip_jitter_mean",
+      "txt_word_count",
+      "txt_unique_word_ratio",
+      "txt_avg_word_length",
+      "txt_sentence_count",
+      "txt_avg_words_per_sent",
+      "txt_char_entropy",
+      "txt_punct_density",
+      "txt_digit_ratio",
+      "sync_confidence",
+      "sync_offset_frames"
+    ],
+    "top_features": [
+      {
+        "feature": "aud_mfcc0_std",
+        "importance": 0.0813
+      },
+      {
+        "feature": "aud_mfcc0_mean",
+        "importance": 0.0588
+      },
+      {
+        "feature": "aud_mfcc3_std",
+        "importance": 0.0545
+      },
+      {
+        "feature": "vid_mar_min",
+        "importance": 0.0458
+      },
+      {
+        "feature": "aud_mfcc1_std",
+        "importance": 0.0419
+      },
+      {
+        "feature": "aud_centroid_mean",
+        "importance": 0.0407
+      },
+      {
+        "feature": "vid_lip_jitter_mean",
+        "importance": 0.037
+      },
+      {
+        "feature": "aud_zcr_mean",
+        "importance": 0.0278
+      },
+      {
+        "feature": "aud_mfcc5_mean",
+        "importance": 0.027
+      },
+      {
+        "feature": "aud_rms_mean",
+        "importance": 0.0262
+      },
+      {
+        "feature": "aud_mfcc10_mean",
+        "importance": 0.0253
+      },
+      {
+        "feature": "sync_confidence",
+        "importance": 0.0233
+      },
+      {
+        "feature": "aud_rms_std",
+        "importance": 0.0229
+      },
+      {
+        "feature": "vid_mar_frame_diff_mean",
+        "importance": 0.0229
+      },
+      {
+        "feature": "aud_mfcc7_mean",
+        "importance": 0.0202
+      }
+    ]
+  },
+  "decision_policy": {
+    "optimal_threshold": 0.5,
+    "abstain_margin": 0.1,
+    "inconclusive_band": [
+      0.4,
+      0.6
+    ]
+  },
+  "metrics": {
+    "grouped_5fold_auc": 0.5511,
+    "grouped_5fold_balanced_acc_at_050": 0.5471
+  }
+}

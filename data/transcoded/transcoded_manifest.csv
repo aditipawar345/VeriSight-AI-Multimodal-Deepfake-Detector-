@@ -1,0 +1,171 @@
+clip_id,transcoded_path,label,corpus,source,status
+RVrRA_Caucasian_(American)_men_id04073_00021,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_men_id04073_00021.mp4,real,FakeAVCeleb,real,ok
+FVfAu_African_women_id03569_00065_id00220_WlHLlTQKj8g_faceswap_id01178_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_African_women_id03569_00065_id00220_WlHLlTQKj8g_faceswap_id01178_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+FVfAu_Asian_(East)_men_id00056_00028_id05743_Fjri4MXHXWY_id08613_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Asian_(East)_men_id00056_00028_id05743_Fjri4MXHXWY_id08613_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+FVfAu_Caucasian_(European)_men_id00520_00187_2_id00981_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Caucasian_(European)_men_id00520_00187_2_id00981_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(American)_men_id01124_00063,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_men_id01124_00063.mp4,real,FakeAVCeleb,real,ok
+RVrRA_African_men_id01076_00005,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_men_id01076_00005.mp4,real,FakeAVCeleb,real,ok
+RVfAu_African_men_id04727_00007_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_African_men_id04727_00007_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_African_women_id00371_00099,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_women_id00371_00099.mp4,real,FakeAVCeleb,real,ok
+RVfAu_Asian_(East)_men_id01683_00052_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Asian_(East)_men_id01683_00052_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(European)_men_id00266_00470,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(European)_men_id00266_00470.mp4,real,FakeAVCeleb,real,ok
+RVrRA_African_men_id02342_00191,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_men_id02342_00191.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(American)_men_id00020_00206,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_men_id00020_00206.mp4,real,FakeAVCeleb,real,ok
+FVfAu_African_women_id00829_00271_id05106_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_African_women_id00829_00271_id05106_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_Caucasian_(European)_men_id00963_00028_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Caucasian_(European)_men_id00963_00028_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_African_men_id02342_00191_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_African_men_id02342_00191_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_African_men_id00366_00118,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_men_id00366_00118.mp4,real,FakeAVCeleb,real,ok
+RVrRA_African_women_id00707_00052,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_women_id00707_00052.mp4,real,FakeAVCeleb,real,ok
+FVfAu_African_men_id01637_00002_id01170_7eoTTk4xyNo_id01452_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_African_men_id01637_00002_id01170_7eoTTk4xyNo_id01452_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Asian_(East)_men_id02332_00055,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id02332_00055.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(European)_men_id01154_00118,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(European)_men_id01154_00118.mp4,real,FakeAVCeleb,real,ok
+FVfAu_Asian_(South)_men_id08314_00028_id08457_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Asian_(South)_men_id08314_00028_id08457_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_Caucasian_(European)_women_id03371_00430_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Caucasian_(European)_women_id03371_00430_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Asian_(South)_men_id06334_00015,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(South)_men_id06334_00015.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(European)_women_id00262_00028,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(European)_women_id00262_00028.mp4,real,FakeAVCeleb,real,ok
+FVfAu_Caucasian_(American)_men_id00088_00005_id00062_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Caucasian_(American)_men_id00088_00005_id00062_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(American)_women_id03556_00043,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_women_id03556_00043.mp4,real,FakeAVCeleb,real,ok
+FVrAu_Asian_(South)_men_id04599_00111_id07108_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Asian_(South)_men_id04599_00111_id07108_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+FVfAu_Caucasian_(European)_men_id01052_00076_id00709_Rh23ELMGsIQ_faceswap_id00063_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Caucasian_(European)_men_id01052_00076_id00709_Rh23ELMGsIQ_faceswap_id00063_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_Asian_(East)_women_id09116_00026_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Asian_(East)_women_id09116_00026_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_Caucasian_(American)_men_id00088_00005_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Caucasian_(American)_men_id00088_00005_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+FVrAu_Asian_(East)_men_id04789_002121,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Asian_(East)_men_id04789_002121.mp4,fake,FakeAVCeleb,video_fake,ok
+FVfAu_Asian_(South)_men_id00033_00276_2_id08457_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Asian_(South)_men_id00033_00276_2_id08457_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(American)_men_id01168_00028,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_men_id01168_00028.mp4,real,FakeAVCeleb,real,ok
+RVfAu_African_women_id03658_00077_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_African_women_id03658_00077_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_African_men_id00391_00052,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_men_id00391_00052.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(American)_women_id00848_00028,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_women_id00848_00028.mp4,real,FakeAVCeleb,real,ok
+RVfAu_Caucasian_(American)_women_id00231_00037_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Caucasian_(American)_women_id00231_00037_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Asian_(East)_women_id08819_00052,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_women_id08819_00052.mp4,real,FakeAVCeleb,real,ok
+FVrAu_Caucasian_(European)_women_id03858_00092_id00484_u7YTz8eFZv0,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Caucasian_(European)_women_id03858_00092_id00484_u7YTz8eFZv0.mp4,fake,FakeAVCeleb,video_fake,ok
+RVrRA_African_men_id02268_00036,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_men_id02268_00036.mp4,real,FakeAVCeleb,real,ok
+FVrAu_Asian_(South)_women_id00149_00284_id02619_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Asian_(South)_women_id00149_00284_id02619_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+RVrRA_Caucasian_(American)_women_id02464_00002,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_women_id02464_00002.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(South)_women_id00747_00053,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(South)_women_id00747_00053.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(European)_men_id00559_00078,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(European)_men_id00559_00078.mp4,real,FakeAVCeleb,real,ok
+RVrRA_African_men_id01036_00010,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_men_id01036_00010.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(East)_men_id05332_00065,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id05332_00065.mp4,real,FakeAVCeleb,real,ok
+RVrRA_African_women_id04820_00015,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_women_id04820_00015.mp4,real,FakeAVCeleb,real,ok
+FVrAu_African_men_id01452_00001_id01835_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_African_men_id01452_00001_id01835_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+RVrRA_Caucasian_(American)_men_id00087_00002,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_men_id00087_00002.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(American)_women_id00841_00078,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_women_id00841_00078.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(South)_women_id05920_00161,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(South)_women_id05920_00161.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(East)_men_id03965_00051,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id03965_00051.mp4,real,FakeAVCeleb,real,ok
+FVrAu_African_men_id01179_00160_id02005_7_Egh9mW5y4_faceswap,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_African_men_id01179_00160_id02005_7_Egh9mW5y4_faceswap.mp4,fake,FakeAVCeleb,video_fake,ok
+RVfAu_Asian_(East)_men_id06878_00001_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Asian_(East)_men_id06878_00001_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_Asian_(East)_women_id06443_00232_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Asian_(East)_women_id06443_00232_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Asian_(South)_women_id06438_00110,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(South)_women_id06438_00110.mp4,real,FakeAVCeleb,real,ok
+FVrAu_Caucasian_(European)_women_id00332_00293_0,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Caucasian_(European)_women_id00332_00293_0.mp4,fake,FakeAVCeleb,video_fake,ok
+RVrRA_Asian_(South)_men_id00857_00347,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(South)_men_id00857_00347.mp4,real,FakeAVCeleb,real,ok
+FVrAu_Caucasian_(European)_women_id00569_00239_id00403_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Caucasian_(European)_women_id00569_00239_id00403_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+RVfAu_Asian_(East)_women_id06061_00002_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Asian_(East)_women_id06061_00002_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+FVrAu_Caucasian_(American)_women_id00431_00039_id03696_Kz45DNXKLXI_faceswap,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Caucasian_(American)_women_id00431_00039_id03696_Kz45DNXKLXI_faceswap.mp4,fake,FakeAVCeleb,video_fake,ok
+FVfAu_African_women_id00220_00027_id05251_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_African_women_id00220_00027_id05251_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(European)_men_id00171_00092,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(European)_men_id00171_00092.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(East)_men_id04774_00032,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id04774_00032.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(American)_women_id01227_00052,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_women_id01227_00052.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(East)_men_id02553_00043,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id02553_00043.mp4,real,FakeAVCeleb,real,ok
+FVfAu_Asian_(South)_women_id07686_00254_id07078_sLVbTD3Dtgw_id02619_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Asian_(South)_women_id07686_00254_id07078_sLVbTD3Dtgw_id02619_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(American)_women_id00398_00016,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_women_id00398_00016.mp4,real,FakeAVCeleb,real,ok
+RVfAu_African_men_id01392_00167_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_African_men_id01392_00167_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_Asian_(East)_women_id05631_00073_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Asian_(East)_women_id05631_00073_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+FVrAu_African_men_id01528_00017_id01597_52WEZxe4_GE,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_African_men_id01528_00017_id01597_52WEZxe4_GE.mp4,fake,FakeAVCeleb,video_fake,ok
+RVrRA_Asian_(East)_men_id06776_00021,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id06776_00021.mp4,real,FakeAVCeleb,real,ok
+FVrAu_Asian_(South)_men_id00103_00241_id04537_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Asian_(South)_men_id00103_00241_id04537_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+RVfAu_African_women_id00371_00099_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_African_women_id00371_00099_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_Caucasian_(American)_women_id01238_00037_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Caucasian_(American)_women_id01238_00037_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(European)_women_id00068_00004,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(European)_women_id00068_00004.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(American)_men_id00060_00307,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_men_id00060_00307.mp4,real,FakeAVCeleb,real,ok
+FVrAu_Asian_(East)_women_id07383_00011_id06065_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Asian_(East)_women_id07383_00011_id06065_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+FVrAu_African_men_id01236_00005_id00478_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_African_men_id01236_00005_id00478_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+FVfAu_Caucasian_(European)_men_id00266_00470_id00055_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Caucasian_(European)_men_id00266_00470_id00055_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+FVfAu_Caucasian_(American)_women_id00272_00195_id02464_1hxJsZYV7mI_id00841_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Caucasian_(American)_women_id00272_00195_id02464_1hxJsZYV7mI_id00841_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_Asian_(East)_women_id06054_00010_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Asian_(East)_women_id06054_00010_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(American)_men_id00021_00010,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_men_id00021_00010.mp4,real,FakeAVCeleb,real,ok
+RVrRA_African_women_id04705_00408,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_women_id04705_00408.mp4,real,FakeAVCeleb,real,ok
+RVrRA_African_men_id00830_00143,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_men_id00830_00143.mp4,real,FakeAVCeleb,real,ok
+FVfAu_Asian_(East)_women_id04057_00015_id00579_yc8eTBM4N3c_id06054_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Asian_(East)_women_id04057_00015_id00579_yc8eTBM4N3c_id06054_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(European)_women_id00826_00065,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(European)_women_id00826_00065.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(European)_women_id00188_00020,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(European)_women_id00188_00020.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(South)_women_id00080_00281,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(South)_women_id00080_00281.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Caucasian_(American)_women_id00428_00017,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_women_id00428_00017.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(East)_men_id06878_00001,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id06878_00001.mp4,real,FakeAVCeleb,real,ok
+RVrRA_African_men_id00944_00135,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_men_id00944_00135.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(East)_women_id02807_00032,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_women_id02807_00032.mp4,real,FakeAVCeleb,real,ok
+FVfAu_African_women_id00832_00078_id03658_8Wtu9VXKqjY_id00592_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_African_women_id00832_00078_id03658_8Wtu9VXKqjY_id00592_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+FVfAu_Caucasian_(European)_women_id00569_00239_1_id00262_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Caucasian_(European)_women_id00569_00239_1_id00262_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+FVfAu_Caucasian_(European)_women_id03941_00021_id00365_XV-imLNJvfk_id00270_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Caucasian_(European)_women_id03941_00021_id00365_XV-imLNJvfk_id00270_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_African_women_id02721_00424,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_women_id02721_00424.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(East)_men_id02365_00028,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id02365_00028.mp4,real,FakeAVCeleb,real,ok
+RVfAu_Asian_(South)_men_id03180_00039_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Asian_(South)_men_id03180_00039_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Asian_(South)_men_id07163_00141,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(South)_men_id07163_00141.mp4,real,FakeAVCeleb,real,ok
+FVfAu_Asian_(South)_men_id07463_00028_id07768_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Asian_(South)_men_id07463_00028_id07768_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(European)_men_id00292_00072,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(European)_men_id00292_00072.mp4,real,FakeAVCeleb,real,ok
+FVrAu_African_women_id03656_00052_id04547_3Qy2g2M47Aw,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_African_women_id03656_00052_id04547_3Qy2g2M47Aw.mp4,fake,FakeAVCeleb,video_fake,ok
+FVrAu_Caucasian_(European)_men_id00946_00126_id00990_G-qzOIgxEoE,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Caucasian_(European)_men_id00946_00126_id00990_G-qzOIgxEoE.mp4,fake,FakeAVCeleb,video_fake,ok
+FVrAu_African_women_id04437_00002_id04245_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_African_women_id04437_00002_id04245_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+RVrRA_Asian_(East)_men_id00126_00173,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id00126_00173.mp4,real,FakeAVCeleb,real,ok
+FVfAu_Asian_(South)_men_id00103_00241_id06334_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Asian_(South)_men_id00103_00241_id06334_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVfAu_Asian_(East)_men_id06467_00010_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Asian_(East)_men_id06467_00010_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_African_women_id03747_00273,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_African_women_id03747_00273.mp4,real,FakeAVCeleb,real,ok
+FVrAu_Asian_(South)_men_id00685_00146_id03180_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Asian_(South)_men_id00685_00146_id03180_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+FVfAu_Caucasian_(European)_women_id00379_00043_id00806_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVfAu_Caucasian_(European)_women_id00379_00043_id00806_wavtolip.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(American)_women_id00272_00195,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_women_id00272_00195.mp4,real,FakeAVCeleb,real,ok
+FVrAu_African_women_id05251_00033_id02824_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_African_women_id05251_00033_id02824_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+RVfAu_Caucasian_(European)_men_id00282_00268_fake,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\RVfAu_Caucasian_(European)_men_id00282_00268_fake.mp4,fake,FakeAVCeleb,audio_fake,ok
+RVrRA_Caucasian_(American)_men_id01048_00160,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Caucasian_(American)_men_id01048_00160.mp4,real,FakeAVCeleb,real,ok
+FVrAu_African_women_id02808_00056_id04374_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_African_women_id02808_00056_id04374_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+FVrAu_Asian_(South)_men_id03180_00039_id04599_wavtolip,C:\deepfake-detector\data\transcoded\FakeAVCeleb\fake\FVrAu_Asian_(South)_men_id03180_00039_id04599_wavtolip.mp4,fake,FakeAVCeleb,video_fake,ok
+RVrRA_Asian_(East)_men_id04884_00028,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(East)_men_id04884_00028.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(South)_men_id03180_00039,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(South)_men_id03180_00039.mp4,real,FakeAVCeleb,real,ok
+RVrRA_Asian_(South)_men_id07179_00206,C:\deepfake-detector\data\transcoded\FakeAVCeleb\real\RVrRA_Asian_(South)_men_id07179_00206.mp4,real,FakeAVCeleb,real,ok
+ModernFake_Hallo2_01247--AcvWJ8bgA8w_3--Hallo2,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo2_01247--AcvWJ8bgA8w_3--Hallo2.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),ok
+ModernFake_AniPortraitAudio_43187--jypAc6XYFfA_1--AniPortraitAudio,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_AniPortraitAudio_43187--jypAc6XYFfA_1--AniPortraitAudio.mp4,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitAudio),ok
+ModernFake_AniPortraitAudio_45525--up1wTd5shfc_6--AniPortraitAudio,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_AniPortraitAudio_45525--up1wTd5shfc_6--AniPortraitAudio.mp4,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitAudio),ok
+ModernFake_LivePortrait_33434--MnLDgaQ9EwM_7--LivePortrait,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_LivePortrait_33434--MnLDgaQ9EwM_7--LivePortrait.mp4,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),ok
+ModernFake_AniPortraitVideo_08056--cyel18g9q0s_47--AniPortraitVideo,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_AniPortraitVideo_08056--cyel18g9q0s_47--AniPortraitVideo.mp4,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitVideo),ok
+ModernFake_Hallo_44943--FMPBq5B8kyc_19--Hallo,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo_44943--FMPBq5B8kyc_19--Hallo.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo),ok
+ModernFake_LivePortrait_51775--SD86_k19Rx8_2--LivePortrait,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_LivePortrait_51775--SD86_k19Rx8_2--LivePortrait.mp4,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),ok
+ModernFake_Hallo_29816--EcjY1r34cBE_18--Hallo,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo_29816--EcjY1r34cBE_18--Hallo.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo),ok
+ModernFake_AniPortraitVideo_32208--SAK2kObsiMY_0--AniPortraitVideo,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_AniPortraitVideo_32208--SAK2kObsiMY_0--AniPortraitVideo.mp4,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitVideo),ok
+ModernFake_LivePortrait_42143--7dw45dGMGNY_0--LivePortrait,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_LivePortrait_42143--7dw45dGMGNY_0--LivePortrait.mp4,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),ok
+ModernFake_Hallo2_62639--U8PnHiRRg-s_7--Hallo2,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo2_62639--U8PnHiRRg-s_7--Hallo2.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),ok
+ModernFake_AniPortraitVideo_47531--aU4rjIl5160_0--AniPortraitVideo,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_AniPortraitVideo_47531--aU4rjIl5160_0--AniPortraitVideo.mp4,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitVideo),ok
+ModernFake_EmoPortrait_50657--rBevKOiYDFc_3--EmoPortrait,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_EmoPortrait_50657--rBevKOiYDFc_3--EmoPortrait.mp4,fake,TalkingHeadBench,TalkingHeadBench (EmoPortrait),ok
+ModernFake_Hallo2_36878--6OavUQ__asM_1--Hallo2,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo2_36878--6OavUQ__asM_1--Hallo2.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),ok
+ModernFake_Hallo_58399--U8PnHiRRg-s_7--Hallo,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo_58399--U8PnHiRRg-s_7--Hallo.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo),ok
+ModernFake_AniPortraitAudio_21534--FbWPEz8NFS8_11--AniPortraitAudio,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_AniPortraitAudio_21534--FbWPEz8NFS8_11--AniPortraitAudio.mp4,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitAudio),ok
+ModernFake_Hallo_36719--oUpzcxwFI6o_3--Hallo,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo_36719--oUpzcxwFI6o_3--Hallo.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo),ok
+ModernFake_EmoPortrait_21486--_mPOfQw2fmY_1--EmoPortrait,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_EmoPortrait_21486--_mPOfQw2fmY_1--EmoPortrait.mp4,fake,TalkingHeadBench,TalkingHeadBench (EmoPortrait),ok
+ModernFake_Hallo_02459--n-omBTsCIDE_1--Hallo,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo_02459--n-omBTsCIDE_1--Hallo.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo),ok
+ModernFake_additional_dataset_20409-xK-_tIjjIY4_34,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_additional_dataset_20409-xK-_tIjjIY4_34.mp4,fake,TalkingHeadBench,TalkingHeadBench (additional_dataset),ok
+ModernFake_AniPortraitAudio_65622--8tRST2F7E-w_21--AniPortraitAudio,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_AniPortraitAudio_65622--8tRST2F7E-w_21--AniPortraitAudio.mp4,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitAudio),ok
+ModernFake_Hallo2_24990--L6ayQbTmoxg_8--Hallo2,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo2_24990--L6ayQbTmoxg_8--Hallo2.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),ok
+ModernFake_LivePortrait_27279--1q-FL1Wd0EE_1--LivePortrait,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_LivePortrait_27279--1q-FL1Wd0EE_1--LivePortrait.mp4,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),ok
+ModernFake_Hallo2_47744--Dy6GWuES-vw_1--Hallo2,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_Hallo2_47744--Dy6GWuES-vw_1--Hallo2.mp4,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),ok
+ModernFake_LivePortrait_58172--XqAwDGvbe9w_7--LivePortrait,C:\deepfake-detector\data\transcoded\modern\fake\ModernFake_LivePortrait_58172--XqAwDGvbe9w_7--LivePortrait.mp4,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),ok
+ModernReal_CelebVHQ_ENcnL_wtU1w_3,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_ENcnL_wtU1w_3.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_vMJwHwQ1Egw_60,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_vMJwHwQ1Egw_60.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_GbMpvC1Y2xA_168_0,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_GbMpvC1Y2xA_168_0.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_EDEeyk50nDQ_33,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_EDEeyk50nDQ_33.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_1WnfdpZYp_s_2,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_1WnfdpZYp_s_2.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_40nMt6y1Log_2_0,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_40nMt6y1Log_2_0.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_E4XW86WBg2Y_1,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_E4XW86WBg2Y_1.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_Qq2xxtQ8XQQ_11,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_Qq2xxtQ8XQQ_11.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_cMwOJoesx8M_1,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_cMwOJoesx8M_1.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_NtTgpzKKGSQ_1,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_NtTgpzKKGSQ_1.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_39Br2A7lxac_15,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_39Br2A7lxac_15.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_1YklLet-e8s_3,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_1YklLet-e8s_3.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_lMA48vIxajE_3,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_lMA48vIxajE_3.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_WRgt9jwEfBw_6,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_WRgt9jwEfBw_6.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_DUjB9LTtzGg_0,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_DUjB9LTtzGg_0.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_MzXkiK4ROhQ_26,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_MzXkiK4ROhQ_26.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_qhZFtomQaxw_2,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_qhZFtomQaxw_2.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_uo4O2CcN-eo_0,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_uo4O2CcN-eo_0.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_RbuWAcKWiy8_1,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_RbuWAcKWiy8_1.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_YKx9UoT7JmE_6,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_YKx9UoT7JmE_6.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_oJJS0WAqTAo_8,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_oJJS0WAqTAo_8.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_XDlC8NyBBro_1,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_XDlC8NyBBro_1.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_H1rttoUCeUg_12,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_H1rttoUCeUg_12.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_YiIl9Uc-UOQ_1,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_YiIl9Uc-UOQ_1.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok
+ModernReal_CelebVHQ_Fa-b3_1JkQw_1,C:\deepfake-detector\data\transcoded\modern\real\ModernReal_CelebVHQ_Fa-b3_1JkQw_1.mp4,real,CelebV-HQ,CelebV-HQ (TalkingHead),ok

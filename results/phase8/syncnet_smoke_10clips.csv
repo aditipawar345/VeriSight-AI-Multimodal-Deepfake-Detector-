@@ -1,0 +1,11 @@
+clip_name,category,sync_confidence,sync_offset_frames,reliable,elapsed_sec
+ModernFake_additional_dataset_20409-xK-_tIjjIY4_34.mp4,Modern Fake,0.014818310737609863,15,True,18.41
+ModernFake_AniPortraitAudio_21534--FbWPEz8NFS8_11--AniPortraitAudio.mp4,Modern Fake,0.016317248344421387,15,True,17.16
+FVfAu_African_men_id01637_00002_id01170_7eoTTk4xyNo_id01452_wavtolip.mp4,Unknown,0.051355957984924316,-15,True,4.42
+FVfAu_African_women_id00220_00027_id05251_wavtolip.mp4,Unknown,0.05206024646759033,-15,True,4.73
+FVfAu_African_women_id00829_00271_id05106_wavtolip.mp4,Unknown,0.042577266693115234,15,True,5.04
+FVfAu_African_women_id00832_00078_id03658_8Wtu9VXKqjY_id00592_wavtolip.mp4,Unknown,0.030047297477722168,15,True,6.36
+FVfAu_African_women_id03569_00065_id00220_WlHLlTQKj8g_faceswap_id01178_wavtolip.mp4,Unknown,0.04980671405792236,15,True,5.16
+FVfAu_Asian_(East)_men_id00056_00028_id05743_Fjri4MXHXWY_id08613_wavtolip.mp4,Unknown,0.032892584800720215,-15,True,6.39
+FVfAu_Asian_(East)_women_id04057_00015_id00579_yc8eTBM4N3c_id06054_wavtolip.mp4,Unknown,0.031899452209472656,-15,True,6.84
+FVfAu_Asian_(South)_men_id00033_00276_2_id08457_wavtolip.mp4,Unknown,0.034769535064697266,-15,True,6.8

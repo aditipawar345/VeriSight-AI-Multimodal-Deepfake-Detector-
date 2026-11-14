@@ -1,0 +1,7 @@
+generator,fake_total,fake_detected,fake_recall,fake_ci_low,fake_ci_high,held_out_real_total,held_out_real_correct,held_out_real_acc,real_ci_low,real_ci_high,balanced_accuracy,identity_status,held_out_real_fpr,fpr_ci_low,fpr_ci_high
+AniPortraitAudio,4,2,0.5,0.15,0.85,13,9,0.6923,0.4237,0.8732,0.5962,identity unverified,0.3077,0.12680000000000002,0.5763
+AniPortraitVideo,3,1,0.3333,0.0615,0.7923,13,8,0.6154,0.3552,0.8229,0.4744,identity unverified,0.38460000000000005,0.17710000000000004,0.6448
+EmoPortrait,2,1,0.5,0.0945,0.9055,13,5,0.3846,0.1771,0.6448,0.4423,identity unverified,0.6154,0.35519999999999996,0.8229
+Hallo,5,4,0.8,0.3755,0.9638,13,9,0.6923,0.4237,0.8732,0.7462,identity unverified,0.3077,0.12680000000000002,0.5763
+Hallo2,5,4,0.8,0.3755,0.9638,13,9,0.6923,0.4237,0.8732,0.7462,identity unverified,0.3077,0.12680000000000002,0.5763
+LivePortrait,5,1,0.2,0.0362,0.6245,13,9,0.6923,0.4237,0.8732,0.4462,identity unverified,0.3077,0.12680000000000002,0.5763

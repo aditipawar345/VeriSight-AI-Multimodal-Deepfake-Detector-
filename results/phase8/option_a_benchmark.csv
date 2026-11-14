@@ -1,0 +1,16 @@
+Feature Set,Classifier,AUC,Balanced_Acc
+1. Original 48 Features,"Random Forest (reg, max_depth=5)",0.5927,56.47
+1. Original 48 Features,"Logistic Regression (L2 reg, C=0.1)",0.6098,60.0
+1. Original 48 Features,"Logistic Regression (L2 reg, C=1.0)",0.6197,59.41
+1. Original 48 Features,"Support Vector Machine (RBF kernel, C=1.0)",0.5366,51.76
+1. Original 48 Features,"Gradient Boosting (n=100, lr=0.05, max_depth=3)",0.5385,52.35
+2. Raw SyncNet (50 Features),"Random Forest (reg, max_depth=5)",0.5511,54.71
+2. Raw SyncNet (50 Features),"Logistic Regression (L2 reg, C=0.1)",0.5866,55.88
+2. Raw SyncNet (50 Features),"Logistic Regression (L2 reg, C=1.0)",0.5979,57.65
+2. Raw SyncNet (50 Features),"Support Vector Machine (RBF kernel, C=1.0)",0.5339,51.18
+2. Raw SyncNet (50 Features),"Gradient Boosting (n=100, lr=0.05, max_depth=3)",0.5167,50.0
+3. Two-Sided Sync Deviation (52 Features),"Random Forest (reg, max_depth=5)",0.5611,55.88
+3. Two-Sided Sync Deviation (52 Features),"Logistic Regression (L2 reg, C=0.1)",0.5715,57.65
+3. Two-Sided Sync Deviation (52 Features),"Logistic Regression (L2 reg, C=1.0)",0.5784,57.06
+3. Two-Sided Sync Deviation (52 Features),"Support Vector Machine (RBF kernel, C=1.0)",0.5318,52.94
+3. Two-Sided Sync Deviation (52 Features),"Gradient Boosting (n=100, lr=0.05, max_depth=3)",0.5196,52.94

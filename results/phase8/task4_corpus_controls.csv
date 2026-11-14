@@ -1,0 +1,5 @@
+control,value,baseline,n,ci_low,ci_high,cost_pp,features_dropped
+corpus_provenance_bal_acc,0.6733,0.7059,85.0,,,,
+single_processed_real_flag_rate,0.0,,30.0,0.0,0.1135,,
+double_processed_real_flag_rate,0.0,,30.0,0.0,0.1135,,
+ablated_feature_bal_acc,0.6706,,,,,-2.35,1.0

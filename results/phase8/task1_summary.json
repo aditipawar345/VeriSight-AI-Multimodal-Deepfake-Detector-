@@ -1,0 +1,14 @@
+{
+  "n_clips": 170,
+  "n_speaker_groups": 147,
+  "largest_group_size": 5,
+  "largest_group_pct": 0.029411764705882353,
+  "random_5fold_accuracy": 0.6823529411764706,
+  "random_5fold_balanced": 0.6823529411764706,
+  "random_5fold_auc": 0.7589619377162629,
+  "grouped_5fold_accuracy": 0.6470588235294118,
+  "grouped_5fold_balanced": 0.6470588235294117,
+  "grouped_5fold_auc": 0.7355709342560555,
+  "grouped_balanced_ci_low": 0.5769562356979404,
+  "grouped_balanced_ci_high": 0.7206274770980653
+}

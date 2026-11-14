@@ -1,0 +1,2 @@
+n_simulations,true_recall,wilson_empirical_coverage,bootstrap_empirical_coverage
+2000,0.45578,0.9995,0.976

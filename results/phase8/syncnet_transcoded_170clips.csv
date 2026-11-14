@@ -1,0 +1,171 @@
+clip_id,label,corpus,source_type,sync_confidence,sync_offset_frames,sync_reliable,elapsed_sec
+RVrRA_Caucasian_(American)_men_id04073_00021,real,FakeAVCeleb,real,0.011431574821472168,15,True,25.11
+FVfAu_African_women_id03569_00065_id00220_WlHLlTQKj8g_faceswap_id01178_wavtolip,fake,FakeAVCeleb,audio_fake,0.04980671405792236,15,True,5.3
+FVfAu_Asian_(East)_men_id00056_00028_id05743_Fjri4MXHXWY_id08613_wavtolip,fake,FakeAVCeleb,audio_fake,0.032892584800720215,-15,True,7.28
+FVfAu_Caucasian_(European)_men_id00520_00187_2_id00981_wavtolip,fake,FakeAVCeleb,audio_fake,0.03074514865875244,-15,True,6.93
+RVrRA_Caucasian_(American)_men_id01124_00063,real,FakeAVCeleb,real,0.010574579238891602,15,True,19.43
+RVrRA_African_men_id01076_00005,real,FakeAVCeleb,real,0.02884078025817871,15,True,7.18
+RVfAu_African_men_id04727_00007_fake,fake,FakeAVCeleb,audio_fake,0.04384899139404297,15,True,5.36
+RVrRA_African_women_id00371_00099,real,FakeAVCeleb,real,0.02713179588317871,15,True,7.32
+RVfAu_Asian_(East)_men_id01683_00052_fake,fake,FakeAVCeleb,audio_fake,0.04311776161193848,15,True,7.27
+RVrRA_Caucasian_(European)_men_id00266_00470,real,FakeAVCeleb,real,0.013919949531555176,15,True,13.35
+RVrRA_African_men_id02342_00191,real,FakeAVCeleb,real,0.024086594581604004,15,True,9.03
+RVrRA_Caucasian_(American)_men_id00020_00206,real,FakeAVCeleb,real,0.01952517032623291,-15,True,15.29
+FVfAu_African_women_id00829_00271_id05106_wavtolip,fake,FakeAVCeleb,audio_fake,0.042577266693115234,15,True,5.44
+RVfAu_Caucasian_(European)_men_id00963_00028_fake,fake,FakeAVCeleb,audio_fake,0.01767873764038086,15,True,16.39
+RVfAu_African_men_id02342_00191_fake,fake,FakeAVCeleb,audio_fake,0.03427016735076904,15,True,8.77
+RVrRA_African_men_id00366_00118,real,FakeAVCeleb,real,0.020206928253173828,-15,True,11.84
+RVrRA_African_women_id00707_00052,real,FakeAVCeleb,real,0.03651463985443115,-15,True,6.04
+FVfAu_African_men_id01637_00002_id01170_7eoTTk4xyNo_id01452_wavtolip,fake,FakeAVCeleb,audio_fake,0.051355957984924316,-15,True,4.02
+RVrRA_Asian_(East)_men_id02332_00055,real,FakeAVCeleb,real,0.027533769607543945,-15,True,7.71
+RVrRA_Caucasian_(European)_men_id01154_00118,real,FakeAVCeleb,real,0.030651569366455078,15,True,6.04
+FVfAu_Asian_(South)_men_id08314_00028_id08457_wavtolip,fake,FakeAVCeleb,audio_fake,0.03238022327423096,-15,True,7.39
+RVfAu_Caucasian_(European)_women_id03371_00430_fake,fake,FakeAVCeleb,audio_fake,0.01598668098449707,15,True,11.49
+RVrRA_Asian_(South)_men_id06334_00015,real,FakeAVCeleb,real,0.026375889778137207,15,True,8.89
+RVrRA_Caucasian_(European)_women_id00262_00028,real,FakeAVCeleb,real,0.010722637176513672,-15,True,17.2
+FVfAu_Caucasian_(American)_men_id00088_00005_id00062_wavtolip,fake,FakeAVCeleb,audio_fake,0.03207707405090332,15,True,6.16
+RVrRA_Caucasian_(American)_women_id03556_00043,real,FakeAVCeleb,real,0.009039163589477539,-15,True,17.54
+FVrAu_Asian_(South)_men_id04599_00111_id07108_wavtolip,fake,FakeAVCeleb,video_fake,0.035391807556152344,-15,True,6.13
+FVfAu_Caucasian_(European)_men_id01052_00076_id00709_Rh23ELMGsIQ_faceswap_id00063_wavtolip,fake,FakeAVCeleb,audio_fake,0.04079699516296387,-15,True,4.85
+RVfAu_Asian_(East)_women_id09116_00026_fake,fake,FakeAVCeleb,audio_fake,0.04150247573852539,15,True,6.27
+RVfAu_Caucasian_(American)_men_id00088_00005_fake,fake,FakeAVCeleb,audio_fake,0.04227328300476074,15,True,7.65
+FVrAu_Asian_(East)_men_id04789_002121,fake,FakeAVCeleb,video_fake,0.024547457695007324,15,True,8.24
+FVfAu_Asian_(South)_men_id00033_00276_2_id08457_wavtolip,fake,FakeAVCeleb,audio_fake,0.034769535064697266,-15,True,6.93
+RVrRA_Caucasian_(American)_men_id01168_00028,real,FakeAVCeleb,real,0.022979736328125,-15,True,6.57
+RVfAu_African_women_id03658_00077_fake,fake,FakeAVCeleb,audio_fake,0.028587937355041504,15,True,10.97
+RVrRA_African_men_id00391_00052,real,FakeAVCeleb,real,0.013698220252990723,-15,True,17.38
+RVrRA_Caucasian_(American)_women_id00848_00028,real,FakeAVCeleb,real,0.015929341316223145,15,True,13.06
+RVfAu_Caucasian_(American)_women_id00231_00037_fake,fake,FakeAVCeleb,audio_fake,0.021181344985961914,-15,True,10.96
+RVrRA_Asian_(East)_women_id08819_00052,real,FakeAVCeleb,real,0.015290379524230957,15,True,16.68
+FVrAu_Caucasian_(European)_women_id03858_00092_id00484_u7YTz8eFZv0,fake,FakeAVCeleb,video_fake,0.02194523811340332,-15,True,9.83
+RVrRA_African_men_id02268_00036,real,FakeAVCeleb,real,0.020297527313232422,-15,True,10.04
+FVrAu_Asian_(South)_women_id00149_00284_id02619_wavtolip,fake,FakeAVCeleb,video_fake,0.0339585542678833,15,True,4.91
+RVrRA_Caucasian_(American)_women_id02464_00002,real,FakeAVCeleb,real,0.033017754554748535,-15,True,5.41
+RVrRA_Asian_(South)_women_id00747_00053,real,FakeAVCeleb,real,0.025309085845947266,-15,True,9.34
+RVrRA_Caucasian_(European)_men_id00559_00078,real,FakeAVCeleb,real,0.015886545181274414,-15,True,12.62
+RVrRA_African_men_id01036_00010,real,FakeAVCeleb,real,0.012620806694030762,15,True,15.72
+RVrRA_Asian_(East)_men_id05332_00065,real,FakeAVCeleb,real,0.03681230545043945,15,True,6.7
+RVrRA_African_women_id04820_00015,real,FakeAVCeleb,real,0.03320789337158203,-15,True,5.85
+FVrAu_African_men_id01452_00001_id01835_wavtolip,fake,FakeAVCeleb,video_fake,0.04123365879058838,15,True,6.76
+RVrRA_Caucasian_(American)_men_id00087_00002,real,FakeAVCeleb,real,0.02466559410095215,-15,True,9.05
+RVrRA_Caucasian_(American)_women_id00841_00078,real,FakeAVCeleb,real,0.026340723037719727,15,True,8.59
+RVrRA_Asian_(South)_women_id05920_00161,real,FakeAVCeleb,real,0.03138017654418945,15,True,6.82
+RVrRA_Asian_(East)_men_id03965_00051,real,FakeAVCeleb,real,0.03116452693939209,-15,True,7.74
+FVrAu_African_men_id01179_00160_id02005_7_Egh9mW5y4_faceswap,fake,FakeAVCeleb,video_fake,0.03405749797821045,-15,True,6.34
+RVfAu_Asian_(East)_men_id06878_00001_fake,fake,FakeAVCeleb,audio_fake,0.03848874568939209,15,True,7.06
+RVfAu_Asian_(East)_women_id06443_00232_fake,fake,FakeAVCeleb,audio_fake,0.02579200267791748,15,True,10.31
+RVrRA_Asian_(South)_women_id06438_00110,real,FakeAVCeleb,real,0.03490173816680908,15,True,5.95
+FVrAu_Caucasian_(European)_women_id00332_00293_0,fake,FakeAVCeleb,video_fake,0.020734548568725586,-15,True,9.3
+RVrRA_Asian_(South)_men_id00857_00347,real,FakeAVCeleb,real,0.03238952159881592,-15,True,5.61
+FVrAu_Caucasian_(European)_women_id00569_00239_id00403_wavtolip,fake,FakeAVCeleb,video_fake,0.033361196517944336,15,True,6.2
+RVfAu_Asian_(East)_women_id06061_00002_fake,fake,FakeAVCeleb,audio_fake,0.014022231101989746,15,True,24.16
+FVrAu_Caucasian_(American)_women_id00431_00039_id03696_Kz45DNXKLXI_faceswap,fake,FakeAVCeleb,video_fake,0.03909564018249512,15,True,5.26
+FVfAu_African_women_id00220_00027_id05251_wavtolip,fake,FakeAVCeleb,audio_fake,0.05206024646759033,-15,True,4.32
+RVrRA_Caucasian_(European)_men_id00171_00092,real,FakeAVCeleb,real,0.015085339546203613,-15,True,13.01
+RVrRA_Asian_(East)_men_id04774_00032,real,FakeAVCeleb,real,0.040683627128601074,-15,True,6.41
+RVrRA_Caucasian_(American)_women_id01227_00052,real,FakeAVCeleb,real,0.034601449966430664,-15,True,8.24
+RVrRA_Asian_(East)_men_id02553_00043,real,FakeAVCeleb,real,0.028992414474487305,15,True,7.39
+FVfAu_Asian_(South)_women_id07686_00254_id07078_sLVbTD3Dtgw_id02619_wavtolip,fake,FakeAVCeleb,audio_fake,0.03831768035888672,-15,True,5.24
+RVrRA_Caucasian_(American)_women_id00398_00016,real,FakeAVCeleb,real,0.02995765209197998,15,True,7.83
+RVfAu_African_men_id01392_00167_fake,fake,FakeAVCeleb,audio_fake,0.025838613510131836,15,True,12.75
+RVfAu_Asian_(East)_women_id05631_00073_fake,fake,FakeAVCeleb,audio_fake,0.03641974925994873,15,True,8.78
+FVrAu_African_men_id01528_00017_id01597_52WEZxe4_GE,fake,FakeAVCeleb,video_fake,0.022264480590820312,-15,True,8.43
+RVrRA_Asian_(East)_men_id06776_00021,real,FakeAVCeleb,real,0.019121170043945312,15,True,8.74
+FVrAu_Asian_(South)_men_id00103_00241_id04537_wavtolip,fake,FakeAVCeleb,video_fake,0.03910362720489502,-15,True,4.92
+RVfAu_African_women_id00371_00099_fake,fake,FakeAVCeleb,audio_fake,0.04367661476135254,15,True,7.07
+RVfAu_Caucasian_(American)_women_id01238_00037_fake,fake,FakeAVCeleb,audio_fake,0.046927452087402344,15,True,6.11
+RVrRA_Caucasian_(European)_women_id00068_00004,real,FakeAVCeleb,real,0.01609349250793457,-15,True,8.92
+RVrRA_Caucasian_(American)_men_id00060_00307,real,FakeAVCeleb,real,0.026010751724243164,-15,True,8.78
+FVrAu_Asian_(East)_women_id07383_00011_id06065_wavtolip,fake,FakeAVCeleb,video_fake,0.03385043144226074,15,True,7.42
+FVrAu_African_men_id01236_00005_id00478_wavtolip,fake,FakeAVCeleb,video_fake,0.03366672992706299,15,True,4.81
+FVfAu_Caucasian_(European)_men_id00266_00470_id00055_wavtolip,fake,FakeAVCeleb,audio_fake,0.031043410301208496,15,True,5.56
+FVfAu_Caucasian_(American)_women_id00272_00195_id02464_1hxJsZYV7mI_id00841_wavtolip,fake,FakeAVCeleb,audio_fake,0.03511464595794678,15,True,5.82
+RVfAu_Asian_(East)_women_id06054_00010_fake,fake,FakeAVCeleb,audio_fake,0.03118717670440674,-15,True,7.1
+RVrRA_Caucasian_(American)_men_id00021_00010,real,FakeAVCeleb,real,0.03725755214691162,-15,True,6.47
+RVrRA_African_women_id04705_00408,real,FakeAVCeleb,real,0.01446390151977539,15,True,11.68
+RVrRA_African_men_id00830_00143,real,FakeAVCeleb,real,0.01244044303894043,15,True,16.65
+FVfAu_Asian_(East)_women_id04057_00015_id00579_yc8eTBM4N3c_id06054_wavtolip,fake,FakeAVCeleb,audio_fake,0.031899452209472656,-15,True,7.07
+RVrRA_Caucasian_(European)_women_id00826_00065,real,FakeAVCeleb,real,0.028698205947875977,-15,True,7.69
+RVrRA_Caucasian_(European)_women_id00188_00020,real,FakeAVCeleb,real,0.040714383125305176,15,True,6.07
+RVrRA_Asian_(South)_women_id00080_00281,real,FakeAVCeleb,real,0.026725292205810547,-15,True,8.56
+RVrRA_Caucasian_(American)_women_id00428_00017,real,FakeAVCeleb,real,0.023232221603393555,15,True,10.27
+RVrRA_Asian_(East)_men_id06878_00001,real,FakeAVCeleb,real,0.03450798988342285,-15,True,7.14
+RVrRA_African_men_id00944_00135,real,FakeAVCeleb,real,0.024044156074523926,15,True,7.84
+RVrRA_Asian_(East)_women_id02807_00032,real,FakeAVCeleb,real,0.02583622932434082,15,True,8.08
+FVfAu_African_women_id00832_00078_id03658_8Wtu9VXKqjY_id00592_wavtolip,fake,FakeAVCeleb,audio_fake,0.030047297477722168,15,True,6.09
+FVfAu_Caucasian_(European)_women_id00569_00239_1_id00262_wavtolip,fake,FakeAVCeleb,audio_fake,0.02316868305206299,15,True,8.81
+FVfAu_Caucasian_(European)_women_id03941_00021_id00365_XV-imLNJvfk_id00270_wavtolip,fake,FakeAVCeleb,audio_fake,0.043442487716674805,-15,True,5.28
+RVrRA_African_women_id02721_00424,real,FakeAVCeleb,real,0.03259551525115967,-15,True,7.46
+RVrRA_Asian_(East)_men_id02365_00028,real,FakeAVCeleb,real,0.02593374252319336,15,True,8.23
+RVfAu_Asian_(South)_men_id03180_00039_fake,fake,FakeAVCeleb,audio_fake,0.031421780586242676,15,True,9.4
+RVrRA_Asian_(South)_men_id07163_00141,real,FakeAVCeleb,real,0.03696143627166748,-15,True,4.69
+FVfAu_Asian_(South)_men_id07463_00028_id07768_wavtolip,fake,FakeAVCeleb,audio_fake,0.03498995304107666,-15,True,5.87
+RVrRA_Caucasian_(European)_men_id00292_00072,real,FakeAVCeleb,real,0.03467857837677002,15,True,6.35
+FVrAu_African_women_id03656_00052_id04547_3Qy2g2M47Aw,fake,FakeAVCeleb,video_fake,0.023867011070251465,15,True,8.36
+FVrAu_Caucasian_(European)_men_id00946_00126_id00990_G-qzOIgxEoE,fake,FakeAVCeleb,video_fake,0.04976785182952881,-15,True,5.42
+FVrAu_African_women_id04437_00002_id04245_wavtolip,fake,FakeAVCeleb,video_fake,0.018172264099121094,15,True,8.6
+RVrRA_Asian_(East)_men_id00126_00173,real,FakeAVCeleb,real,0.017032980918884277,-15,True,13.64
+FVfAu_Asian_(South)_men_id00103_00241_id06334_wavtolip,fake,FakeAVCeleb,audio_fake,0.03713357448577881,-15,True,5.85
+RVfAu_Asian_(East)_men_id06467_00010_fake,fake,FakeAVCeleb,audio_fake,0.029971003532409668,15,True,9.03
+RVrRA_African_women_id03747_00273,real,FakeAVCeleb,real,0.012322783470153809,15,True,17.88
+FVrAu_Asian_(South)_men_id00685_00146_id03180_wavtolip,fake,FakeAVCeleb,video_fake,0.02193892002105713,-15,True,10.06
+FVfAu_Caucasian_(European)_women_id00379_00043_id00806_wavtolip,fake,FakeAVCeleb,audio_fake,0.03274846076965332,15,True,6.72
+RVrRA_Caucasian_(American)_women_id00272_00195,real,FakeAVCeleb,real,0.018070220947265625,-15,True,11.32
+FVrAu_African_women_id05251_00033_id02824_wavtolip,fake,FakeAVCeleb,video_fake,0.043665528297424316,-15,True,4.58
+RVfAu_Caucasian_(European)_men_id00282_00268_fake,fake,FakeAVCeleb,audio_fake,0.03181874752044678,15,True,9.37
+RVrRA_Caucasian_(American)_men_id01048_00160,real,FakeAVCeleb,real,0.031743645668029785,15,True,5.82
+FVrAu_African_women_id02808_00056_id04374_wavtolip,fake,FakeAVCeleb,video_fake,0.02606940269470215,15,True,8.56
+FVrAu_Asian_(South)_men_id03180_00039_id04599_wavtolip,fake,FakeAVCeleb,video_fake,0.03065478801727295,-15,True,6.88
+RVrRA_Asian_(East)_men_id04884_00028,real,FakeAVCeleb,real,0.031311631202697754,-15,True,5.8
+RVrRA_Asian_(South)_men_id03180_00039,real,FakeAVCeleb,real,0.022346973419189453,-15,True,9.71
+RVrRA_Asian_(South)_men_id07179_00206,real,FakeAVCeleb,real,0.021106839179992676,-14,True,10.34
+ModernFake_Hallo2_01247--AcvWJ8bgA8w_3--Hallo2,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),0.0108109712600708,15,True,23.45
+ModernFake_AniPortraitAudio_43187--jypAc6XYFfA_1--AniPortraitAudio,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitAudio),0.008059382438659668,-15,True,19.78
+ModernFake_AniPortraitAudio_45525--up1wTd5shfc_6--AniPortraitAudio,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitAudio),0.010135650634765625,-15,True,14.4
+ModernFake_LivePortrait_33434--MnLDgaQ9EwM_7--LivePortrait,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),0.013709068298339844,15,True,13.52
+ModernFake_AniPortraitVideo_08056--cyel18g9q0s_47--AniPortraitVideo,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitVideo),0.009659886360168457,15,True,18.75
+ModernFake_Hallo_44943--FMPBq5B8kyc_19--Hallo,fake,TalkingHeadBench,TalkingHeadBench (Hallo),0.01319122314453125,15,True,18.21
+ModernFake_LivePortrait_51775--SD86_k19Rx8_2--LivePortrait,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),0.014124035835266113,15,True,13.73
+ModernFake_Hallo_29816--EcjY1r34cBE_18--Hallo,fake,TalkingHeadBench,TalkingHeadBench (Hallo),0.013483047485351562,15,True,18.54
+ModernFake_AniPortraitVideo_32208--SAK2kObsiMY_0--AniPortraitVideo,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitVideo),0.013541698455810547,15,True,14.47
+ModernFake_LivePortrait_42143--7dw45dGMGNY_0--LivePortrait,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),0.010554194450378418,15,True,18.22
+ModernFake_Hallo2_62639--U8PnHiRRg-s_7--Hallo2,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),0.00941169261932373,-15,True,16.94
+ModernFake_AniPortraitVideo_47531--aU4rjIl5160_0--AniPortraitVideo,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitVideo),0.01349329948425293,-15,True,17.71
+ModernFake_EmoPortrait_50657--rBevKOiYDFc_3--EmoPortrait,fake,TalkingHeadBench,TalkingHeadBench (EmoPortrait),0.016434073448181152,-15,True,15.82
+ModernFake_Hallo2_36878--6OavUQ__asM_1--Hallo2,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),0.011681437492370605,-15,True,17.73
+ModernFake_Hallo_58399--U8PnHiRRg-s_7--Hallo,fake,TalkingHeadBench,TalkingHeadBench (Hallo),0.009322524070739746,-15,True,20.27
+ModernFake_AniPortraitAudio_21534--FbWPEz8NFS8_11--AniPortraitAudio,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitAudio),0.016317248344421387,15,True,17.47
+ModernFake_Hallo_36719--oUpzcxwFI6o_3--Hallo,fake,TalkingHeadBench,TalkingHeadBench (Hallo),0.015037894248962402,15,True,16.42
+ModernFake_EmoPortrait_21486--_mPOfQw2fmY_1--EmoPortrait,fake,TalkingHeadBench,TalkingHeadBench (EmoPortrait),0.012594103813171387,15,True,16.71
+ModernFake_Hallo_02459--n-omBTsCIDE_1--Hallo,fake,TalkingHeadBench,TalkingHeadBench (Hallo),0.016397953033447266,-15,True,15.07
+ModernFake_additional_dataset_20409-xK-_tIjjIY4_34,fake,TalkingHeadBench,TalkingHeadBench (additional_dataset),0.014818310737609863,15,True,16.24
+ModernFake_AniPortraitAudio_65622--8tRST2F7E-w_21--AniPortraitAudio,fake,TalkingHeadBench,TalkingHeadBench (AniPortraitAudio),0.011866569519042969,15,True,16.26
+ModernFake_Hallo2_24990--L6ayQbTmoxg_8--Hallo2,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),0.008708834648132324,-15,True,21.24
+ModernFake_LivePortrait_27279--1q-FL1Wd0EE_1--LivePortrait,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),0.011989355087280273,15,True,15.3
+ModernFake_Hallo2_47744--Dy6GWuES-vw_1--Hallo2,fake,TalkingHeadBench,TalkingHeadBench (Hallo2),0.010859370231628418,15,True,16.01
+ModernFake_LivePortrait_58172--XqAwDGvbe9w_7--LivePortrait,fake,TalkingHeadBench,TalkingHeadBench (LivePortrait),0.013041496276855469,15,True,20.48
+ModernReal_CelebVHQ_ENcnL_wtU1w_3,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.017387032508850098,15,True,11.13
+ModernReal_CelebVHQ_vMJwHwQ1Egw_60,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.04491150379180908,15,True,6.54
+ModernReal_CelebVHQ_GbMpvC1Y2xA_168_0,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.060025691986083984,-15,True,3.74
+ModernReal_CelebVHQ_EDEeyk50nDQ_33,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.025259733200073242,15,True,9.65
+ModernReal_CelebVHQ_1WnfdpZYp_s_2,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.03603827953338623,15,True,5.37
+ModernReal_CelebVHQ_40nMt6y1Log_2_0,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.022945165634155273,-15,True,9.52
+ModernReal_CelebVHQ_E4XW86WBg2Y_1,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.025466442108154297,-15,True,10.32
+ModernReal_CelebVHQ_Qq2xxtQ8XQQ_11,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.04182779788970947,-15,True,3.81
+ModernReal_CelebVHQ_cMwOJoesx8M_1,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.024619460105895996,-15,True,4.67
+ModernReal_CelebVHQ_NtTgpzKKGSQ_1,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.021226167678833008,-15,True,7.31
+ModernReal_CelebVHQ_39Br2A7lxac_15,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.007709980010986328,15,True,22.72
+ModernReal_CelebVHQ_1YklLet-e8s_3,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.021456480026245117,15,True,8.17
+ModernReal_CelebVHQ_lMA48vIxajE_3,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.062125563621520996,-15,True,3.45
+ModernReal_CelebVHQ_WRgt9jwEfBw_6,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.05101966857910156,15,True,3.95
+ModernReal_CelebVHQ_DUjB9LTtzGg_0,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.04063451290130615,15,True,4.35
+ModernReal_CelebVHQ_MzXkiK4ROhQ_26,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.006586670875549316,-15,True,22.26
+ModernReal_CelebVHQ_qhZFtomQaxw_2,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.0467371940612793,-15,True,4.82
+ModernReal_CelebVHQ_uo4O2CcN-eo_0,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.05396759510040283,-15,True,3.62
+ModernReal_CelebVHQ_RbuWAcKWiy8_1,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.028621435165405273,-15,True,5.36
+ModernReal_CelebVHQ_YKx9UoT7JmE_6,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.04596853256225586,-15,True,3.46
+ModernReal_CelebVHQ_oJJS0WAqTAo_8,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.02898097038269043,15,True,7.1
+ModernReal_CelebVHQ_XDlC8NyBBro_1,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.015122413635253906,15,True,10.83
+ModernReal_CelebVHQ_H1rttoUCeUg_12,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.02496337890625,15,True,6.26
+ModernReal_CelebVHQ_YiIl9Uc-UOQ_1,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.016007423400878906,15,True,12.78
+ModernReal_CelebVHQ_Fa-b3_1JkQw_1,real,CelebV-HQ,CelebV-HQ (TalkingHead),0.06280434131622314,15,True,3.1
