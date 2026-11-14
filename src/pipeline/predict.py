@@ -247,6 +247,10 @@ def predict(video_path: str) -> dict:
             is_reliable = False
             reasons.append("there is no audio track")
 
+        if not has_speech:
+            is_reliable = False
+            reasons.append("no speech detected in audio")
+
         if face_tracked_ratio < 0.50:
             is_reliable = False
             reasons.append("face tracking is below 50% of analysed frames")
