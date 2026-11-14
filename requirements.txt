@@ -27,3 +27,7 @@ uvicorn==0.52.1
 python-multipart==0.0.32
 requests==2.34.2
 streamlit==1.63.0
+
+# Model attribution & explainability
+shap==0.51.0
+

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Batch Queue: test_batch_002</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f8fafc; color: #1e293b; margin: 0; padding: 24px; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .card { background: white; border-radius: 8px; border: 1px solid #e2e8f0; padding: 20px; margin-bottom: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .disclaimer { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 14px 18px; border-radius: 4px; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.5; }
+    h1 { margin: 0 0 8px 0; font-size: 1.8rem; color: #0f172a; }
+    .meta-bar { color: #64748b; font-size: 0.9rem; margin-bottom: 16px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; }
+    .badge-flagged { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+    .badge-not-flagged { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+    .badge-cannot-assess { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; }
+    .data-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.9rem; }
+    .data-table th, .data-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+    .data-table th { background: #f8fafc; font-weight: 600; color: #475569; }
+    .data-table tr:hover { background: #f8fafc; }
+    .limits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 12px; }
+    .limit-stat { background: #f1f5f9; padding: 12px 16px; border-radius: 6px; }
+    .limit-label { font-size: 0.8rem; color: #64748b; font-weight: 600; text-transform: uppercase; }
+    .limit-val { font-size: 1.3rem; font-weight: 700; color: #0f172a; margin-top: 4px; }
+    .limit-ci { font-size: 0.8rem; color: #64748b; margin-top: 2px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.85em; background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Batch Assessment Queue</h1>
+      <div class="meta-bar">
+        Batch ID: <code>test_batch_002</code> | Model File Hash: <code>5fcdaeaedf1290dab7da7f93e9db0735cbd36f133cd9a4e370bfb0831aa6960c</code>
+      </div>
+
+      <div class="disclaimer">
+        <strong>Disclaimer:</strong> This shows what the model used, not what is true about this video. Not checked: audio-visual sync, generator identity, image-only edits, footage without a visible speaking face.
+      </div>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>File Name</th>
+            <th>Input SHA-256</th>
+            <th>Score</th>
+            <th>Label</th>
+            <th>Reason</th>
+            <th>Model Hash</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+        <tr>
+          <td><strong>1</strong></td>
+          <td><a href="clips/FVfAu_African_women_id03569_00065_id00220_WlHLlTQKj8g_faceswap_id01178_wavtolip_detail.html"><strong>FVfAu_African_women_id03569_00065_id00220_WlHLlTQKj8g_faceswap_id01178_wavtolip.mp4</strong></a></td>
+          <td><code title="36bfbeee4a02fd44a560c2d40babeb128c273dba38c07cc6d42b3b6b720b32a7">36bfbeee4a02...</code></td>
+          <td>0.6908</td>
+          <td><span class="badge badge-flagged">Flagged for review</span></td>
+          <td><small></small></td>
+          <td><code title="5fcdaeaedf1290dab7da7f93e9db0735cbd36f133cd9a4e370bfb0831aa6960c">5fcdaeaedf12...</code></td>
+        </tr>
+        
+        <tr>
+          <td><strong>2</strong></td>
+          <td><a href="clips/ModernFake_AniPortraitAudio_43187--jypAc6XYFfA_1--AniPortraitAudio_detail.html"><strong>ModernFake_AniPortraitAudio_43187--jypAc6XYFfA_1--AniPortraitAudio.mp4</strong></a></td>
+          <td><code title="b3f69d3692970a74d9e943f743f44930ef15d0f2785618a27103a20cd5b41fc1">b3f69d369297...</code></td>
+          <td>0.6092</td>
+          <td><span class="badge badge-flagged">Flagged for review</span></td>
+          <td><small></small></td>
+          <td><code title="5fcdaeaedf1290dab7da7f93e9db0735cbd36f133cd9a4e370bfb0831aa6960c">5fcdaeaedf12...</code></td>
+        </tr>
+        
+        <tr>
+          <td><strong>3</strong></td>
+          <td><a href="clips/ModernFake_Hallo2_01247--AcvWJ8bgA8w_3--Hallo2_detail.html"><strong>ModernFake_Hallo2_01247--AcvWJ8bgA8w_3--Hallo2.mp4</strong></a></td>
+          <td><code title="39fdf076ee21613aac8307d10090867127c85494e895ef7266ed132900fb713f">39fdf076ee21...</code></td>
+          <td>0.6024</td>
+          <td><span class="badge badge-flagged">Flagged for review</span></td>
+          <td><small></small></td>
+          <td><code title="5fcdaeaedf1290dab7da7f93e9db0735cbd36f133cd9a4e370bfb0831aa6960c">5fcdaeaedf12...</code></td>
+        </tr>
+        
+        <tr>
+          <td><strong>4</strong></td>
+          <td><a href="clips/ModernReal_CelebVHQ_ENcnL_wtU1w_3_detail.html"><strong>ModernReal_CelebVHQ_ENcnL_wtU1w_3.mp4</strong></a></td>
+          <td><code title="586d114b65bcda2b1ea86135b236c4a3d34fce973c2eebd10d057315da73d628">586d114b65bc...</code></td>
+          <td>0.4055</td>
+          <td><span class="badge badge-not-flagged">Not flagged</span></td>
+          <td><small></small></td>
+          <td><code title="5fcdaeaedf1290dab7da7f93e9db0735cbd36f133cd9a4e370bfb0831aa6960c">5fcdaeaedf12...</code></td>
+        </tr>
+        
+        <tr>
+          <td><strong>5</strong></td>
+          <td><a href="clips/RVrRA_Caucasian_(American)_men_id04073_00021_detail.html"><strong>RVrRA_Caucasian_(American)_men_id04073_00021.mp4</strong></a></td>
+          <td><code title="8eacb5c92ce6ba642c9113e0b232e678d02f5f94e1ee58fbadef64b14f054f23">8eacb5c92ce6...</code></td>
+          <td>0.3658</td>
+          <td><span class="badge badge-not-flagged">Not flagged</span></td>
+          <td><small></small></td>
+          <td><code title="5fcdaeaedf1290dab7da7f93e9db0735cbd36f133cd9a4e370bfb0831aa6960c">5fcdaeaedf12...</code></td>
+        </tr>
+        
+        <tr>
+          <td><strong>6</strong></td>
+          <td><a href="clips/corrupt_sample_detail.html"><strong>corrupt_sample.mp4</strong></a></td>
+          <td><code title="2c08a80f142b0a8ae40862e5faacafa5c1cd659eb1d6d836f6f0d36037e75df3">2c08a80f142b...</code></td>
+          <td></td>
+          <td><span class="badge badge-cannot-assess">Cannot assess</span></td>
+          <td><small>corrupt file or no video stream</small></td>
+          <td><code title="5fcdaeaedf1290dab7da7f93e9db0735cbd36f133cd9a4e370bfb0831aa6960c">5fcdaeaedf12...</code></td>
+        </tr>
+        
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Limits Panel -->
+    <div class="card">
+      <h2>Measured Limits Panel</h2>
+      <p style="font-size:0.9rem;color:#64748b;">
+        Operating characteristics for the frozen model at decision threshold 0.50.
+      </p>
+
+      <div class="limits-grid">
+        <div class="limit-stat">
+          <div class="limit-label">Recall on Manipulated Clips</div>
+          <div class="limit-val">70.6%</div>
+          <div class="limit-ci">95% CI: [57.65%, 70.59%] (n = 170)</div>
+        </div>
+        <div class="limit-stat">
+          <div class="limit-label">False-Positive Rate on Unaltered Clips</div>
+          <div class="limit-val">30.6%</div>
+          <div class="limit-ci">95% CI: [24.71%, 35.29%] (n = 170)</div>
+        </div>
+        <div class="limit-stat">
+          <div class="limit-label">Sample Size</div>
+          <div class="limit-val">170 clips</div>
+          <div class="limit-ci">Cross-validation corpus</div>
+        </div>
+      </div>
+
+      <h3 style="margin-top:20px;">Positive Predictive Value at Varying Prevalences</h3>
+      <p style="font-size:0.85rem;color:#64748b;">
+        Computed as s&times;p / (s&times;p + f&times;(1&minus;p)) where s is recall, f is false-positive rate, and p is prevalence.
+        Every positive predictive value is a point estimate.
+      </p>
+      <table class="data-table" style="max-width:400px;">
+        <thead>
+          <tr>
+            <th>Prevalence (Base Rate)</th>
+            <th>Positive Predictive Value (Point Estimate)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1%</td><td><strong>2.3%</strong></td></tr><tr><td>5%</td><td><strong>10.8%</strong></td></tr><tr><td>20%</td><td><strong>36.6%</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</body>
+</html>

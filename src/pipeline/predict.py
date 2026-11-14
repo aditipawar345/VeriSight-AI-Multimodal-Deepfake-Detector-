@@ -201,6 +201,7 @@ def predict(video_path: str) -> dict:
         # Step 4: Whisper transcription & NLP text features
         t0 = time.time()
         transcript_text = ""
+        transcript_segments = []
         speech_duration_s = 0.0
         txt_feats = [0.0] * len(TEXT_FEAT_NAMES)
         if has_speech and has_audio:
@@ -211,12 +212,21 @@ def predict(video_path: str) -> dict:
                 segs = res_w.get("segments", [])
                 if segs:
                     speech_duration_s = sum(float(s.get("end", 0.0)) - float(s.get("start", 0.0)) for s in segs)
+                    transcript_segments = [
+                        {
+                            "start": round(float(s.get("start", 0.0)), 2),
+                            "end": round(float(s.get("end", 0.0)), 2),
+                            "text": s.get("text", "").strip()
+                        }
+                        for s in segs
+                    ]
                 else:
                     speech_duration_s = duration_s if transcript_text else 0.0
                 if transcript_text:
                     txt_feats = extract_text_features(transcript_text)
             except Exception:
                 transcript_text = ""
+                transcript_segments = []
                 speech_duration_s = 0.0
         timings["transcription_nlp_s"] = round(time.time() - t0, 3)
 
@@ -346,6 +356,9 @@ def predict(video_path: str) -> dict:
             "reliability": reliability,
             "reasons": reasons,
             "transcript": transcript_text,
+            "transcript_segments": transcript_segments,
+            "features": feature_map,
+            "feature_vector": vector,
             "timings_s": timings,
             "model_version": meta.get("model_version", "6.0-standardized"),
             "disclaimer": "This shows what the model used, not what is true about this video. Not checked: audio-visual sync, generator identity, image-only edits, footage without a visible speaking face."
