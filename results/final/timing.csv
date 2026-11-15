@@ -1,0 +1,11 @@
+rank,clip_id,corpus,source,true_label,duration_s,analysis_time_s,pipeline_time_s,score,verdict
+1,ModernReal_CelebVHQ_RbuWAcKWiy8_1,CelebV-HQ,CelebV-HQ (TalkingHead),real,4.9,5.902,5.898,0.3752,not_flagged
+2,RVrRA_Caucasian_(American)_men_id04073_00021,FakeAVCeleb,real,real,13.3,10.54,10.535,0.3467,not_flagged
+3,ModernReal_CelebVHQ_cMwOJoesx8M_1,CelebV-HQ,CelebV-HQ (TalkingHead),real,4.1,4.502,4.498,0.2507,not_flagged
+4,RVrRA_African_men_id01036_00010,FakeAVCeleb,real,real,12.0,12.759,12.754,0.3481,not_flagged
+5,RVrRA_Caucasian_(European)_women_id00262_00028,FakeAVCeleb,real,real,12.9,9.89,9.887,0.3043,not_flagged
+6,ModernReal_CelebVHQ_H1rttoUCeUg_12,CelebV-HQ,CelebV-HQ (TalkingHead),real,5.6,5.801,5.797,0.3397,not_flagged
+7,RVrRA_Caucasian_(European)_men_id01154_00118,FakeAVCeleb,real,real,4.8,5.51,5.506,0.3468,not_flagged
+8,RVrRA_African_men_id02268_00036,FakeAVCeleb,real,real,7.4,10.117,10.112,0.2715,not_flagged
+9,RVrRA_Caucasian_(European)_men_id00266_00470,FakeAVCeleb,real,real,9.8,8.207,8.202,0.2843,not_flagged
+10,ModernReal_CelebVHQ_E4XW86WBg2Y_1,CelebV-HQ,CelebV-HQ (TalkingHead),real,8.1,8.06,8.055,0.3417,not_flagged
