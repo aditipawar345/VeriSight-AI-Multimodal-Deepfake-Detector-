@@ -1,188 +1,76 @@
-﻿# Multimodal Deepfake Detector
+﻿# Multimodal Media Assessment Tool
 
-An end-to-end multimodal machine learning system for detecting synthetic and manipulated talking-head video clips.
-
-The system analyzes three synchronized modalities:
-1. **Audio Acoustics (32 features)**: MFCCs 0-12 (mean & std), spectral centroid, zero-crossing rate, and RMS energy to catch voice synthesis and cloning artifacts.
-2. **Video Kinematics (8 features)**: MediaPipe FaceLandmarker lip aspect ratio (MAR) distributions, temporal frame difference velocity, and lip jitter kinematics.
-3. **Transcript NLP (8 features)**: Whisper automatic speech transcription lexical diversity, word counts, character entropy, and punctuation/digit patterns.
-
-Predictions are fused using a calibrated **Random Forest ensemble (48 features)** trained on both historical benchmarks (*FakeAVCeleb*) and modern 2024-2026 diffusion/avatar generators (*TalkingHeadBench*, *CelebV-HQ*), standardized to 256x256 25fps CFR H.264 with 16kHz mono audio normalization.
+A triage aid designed to assist human analysts in prioritizing short audiovisual recordings of speaking individuals for secondary review.
 
 ---
 
-## Architecture Overview
+## 1. Overview and Purpose
 
-```
-[Uploaded .mp4]
-       │
-       ▼
-[Standardization Preprocessor (src/pipeline/preprocess.py)]
-   ├─ Resolution: 256x256 CFR 25fps (libx264, CRF 23, yuv420p)
-   └─ Audio: 16 kHz Mono, EBU R128 Loudness Normalization
-       │
-       ├─────────────────────────┬─────────────────────────┐
-       ▼                         ▼                         ▼
-[Audio Feature Extraction]   [Video Feature Extraction]  [Whisper Transcription & NLP]
-- 32-dim MFCCs & Spectral   - 8-dim MAR & Lip Jitter   - 8-dim Lexical Diversity & Entropy
-       │                         │                         │
-       └─────────────────────────┼─────────────────────────┘
-                                 ▼
-                     [Reliability Audit & Gate]
-                     - Face tracked in >= 50% frames & >= 30 frames
-                     - Speech present (non-silent audio)
-                     - Non-empty speech transcript
-                                 │
-                     ┌───────────┴───────────┐
-                  (Passes)                (Fails)
-                     │                       │
-                     ▼                       ▼
-      [48-dim Fusion Classifier]       [Inconclusive]
-      - Probability: P(fake)           (Explicit warning emitted)
-                     │
-      ┌──────────────┴──────────────┐
-  P > 0.64      0.44 <= P <= 0.64   P < 0.44
-     │                 │               │
-     ▼                 ▼               ▼
-[LIKELY FAKE]   [INCONCLUSIVE]   [LIKELY REAL]
-```
+This tool serves strictly as a triage mechanism. It scores audiovisual media across 48 acoustic, kinematic, and linguistic features using a frozen Random Forest model. 
+
+The software does not establish ground truth. Its output reflects statistical anomalies in the analyzed modalities and indicates whether a recording warrants manual inspection based on a fixed decision threshold of 0.50.
+
+### Standing Operational Disclaimer
+> *"This shows what the model used, not what is true about this video. Not checked: audio-visual sync, generator identity, image-only edits, footage without a visible speaking face."*
 
 ---
 
-## Fresh-Machine Setup
+## 2. Installation and Quickstart
 
-### Prerequisites
-- Windows 10/11 (or Linux/macOS)
-- Python 3.10, 3.11, or 3.12
-- Internet access for downloading Whisper weights on first run
-
-### Quick Setup
-
-```powershell
-# 1. Clone repository
-git clone <repo-url>
-cd deepfake-detector
-
-# 2. Create and activate virtual environment
-python -m venv venv
-.\venv\Scripts\activate
-
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Verify installation and model assets
-python -m src.startup_check
-```
-
----
-
-## Launching the Product
-
-You can launch the complete end-to-end product with one command:
-
-### 1-Click Launch (Both API and Streamlit UI)
-Double-click `run_all.bat` or run in terminal:
+### Automated Setup
+From the project root on a 64-bit Windows machine:
 ```cmd
-run_all.bat
+setup.bat
 ```
-This performs a startup self-check, launches the FastAPI service on `http://localhost:8000`, and opens the Streamlit frontend on `http://localhost:8501`.
+This script provisions an isolated virtual environment (`venv`), installs pinned dependencies from `requirements.txt`, fetches the MediaPipe facial landmark model asset, and runs system validation via `check.py`.
 
-### Individual Launch Scripts
-- **API Backend**: `run_api.bat` (serves FastAPI at `http://localhost:8000`)
-- **Dashboard Frontend**: `run_dashboard.bat` (serves Streamlit UI at `http://localhost:8501`)
+### Starting the Service
+Launch the local web interface and API service:
+```cmd
+start.bat
+```
+The interactive application opens at `http://localhost:8000`.
+
+### Batch Processing
+To process a directory of MP4 files into a prioritized review queue:
+```cmd
+run_batch.bat <folder_path>
+```
+Outputs a ranked queue table (`queue.csv` and `queue.html`) within `results/batches/<batch_id>/`.
 
 ---
 
-## API Usage
+## 3. Output Categories
 
-### Endpoints
+Every assessed video receives exactly one status:
 
-#### `GET /health`
-Returns service status and full model metadata from `models/final_model_meta.json`.
-```json
-{
-  "status": "ok",
-  "service": "deepfake-detector",
-  "model_version": "5.0-standardized-production",
-  "features_active": 48,
-  "decision_threshold": 0.54,
-  "abstain_margin": 0.1
-}
-```
-
-#### `POST /predict`
-Uploads an MP4 video clip (limit: 200MB) for inference:
-```bash
-curl -X POST "http://localhost:8000/predict" \
-  -H "accept: application/json" \
-  -F "file=@sample_video.mp4;type=video/mp4"
-```
-
-Response schema:
-```json
-{
-  "verdict": "likely_fake",
-  "p_fake": 0.78,
-  "per_modality_scores": {
-    "audio_p_fake": 0.81,
-    "video_p_fake": 0.69,
-    "text_p_fake": 0.52
-  },
-  "reliability": {
-    "face_tracked_ratio": 0.98,
-    "frames_analyzed": 125,
-    "frames_with_face": 123,
-    "has_speech": true,
-    "duration_s": 5.0,
-    "is_reliable": true
-  },
-  "reasons": [
-    "multimodal fusion score (78.0%) exceeded fake threshold (54.0%)"
-  ],
-  "transcript": "Hello, this is a test clip.",
-  "timings_s": {
-    "normalization_s": 1.2,
-    "audio_extraction_s": 0.4,
-    "video_kinematics_s": 5.1,
-    "transcription_nlp_s": 3.8,
-    "model_inference_s": 0.002,
-    "total_pipeline_s": 10.5
-  },
-  "model_version": "5.0-standardized-production",
-  "limitations": [...]
-}
-```
+- `flagged`: The score meets or exceeds the 0.50 threshold. The item is queued for human inspection.
+- `not_flagged`: The score is below the 0.50 threshold.
+- `cannot_assess`: Operational conditions are insufficient for evaluation. Common causes include absence of an audio track, lack of spoken audio, speech shorter than 3.0 seconds, face tracking on fewer than 50% of analyzed frames, or an empty transcript.
 
 ---
 
-## CLI Inference
+## 4. Reproducing Claims Ledger Numbers
 
-You can run direct inference from the command line:
-```powershell
-python -m src.pipeline.predict path/to/video.mp4
+Headline metrics and claims ledger values can be reproduced across fixed cross-validation seeds (seeds 42 to 61) using:
+```cmd
+venv\Scripts\python reproduce_results.py
 ```
+This utility recalculates metrics from cached inputs, compares them against `results/phase8/claims_ledger.csv`, and writes comparison results to `results/final/reproduced_numbers.csv`.
 
 ---
 
-## Automated Verification & Test Suite
+## 5. Measured Bounds and Further Information
 
-Run the full automated test suite using `unittest`:
-```powershell
-# 1. Test Feature Parity against stored dataset values
-python -m unittest tests.test_parity -v
-
-# 2. Test Production Smoke & Edge Cases (real, fake, silent, corrupt)
-python -m unittest tests.test_smoke -v
-```
+For empirical operating characteristics, false-positive estimates, compression stability evaluations, untested conditions, and the known defect log, see [RELEASE.md](RELEASE.md).
 
 ---
 
-## Empirical Benchmark & Validation Summary
+## 6. Licences
 
-| Benchmark | Value | Note |
-|---|---|---|
-| **5-Fold Stratified CV Accuracy** | **66.47% (±6.06%)** | Evaluated on 170 standardized clips |
-| **LOGO Balanced Accuracy** | **72.02%** | Leave-One-Generator-Out evaluation |
-| **Modern Real Accuracy** | **100.0%** | Zero false positives on held-out modern real clips |
-| **Modern Unseen Fake Recall** | **56.0%** (95% Wilson CI: [37.1%, 73.3%]) | Evaluated across 6 modern generator families |
-| **Decision Policy** | Optimal Threshold: `0.54`, Abstain Margin: `±0.10` | Inconclusive Band: `[0.44, 0.64]` |
+- **Code:** Apache License 2.0. See individual headers and package documentation.
+- **Model Components:**
+  - Whisper base model: MIT License (OpenAI).
+  - MediaPipe Face Landmarker: Apache License 2.0 (Google LLC).
+  - scikit-learn Random Forest: BSD 3-Clause License.
+- **Datasets:** Evaluation datasets (FakeAVCeleb, CelebV-HQ, TalkingHeadBench) remain subject to their respective upstream research and non-commercial licensing terms.
