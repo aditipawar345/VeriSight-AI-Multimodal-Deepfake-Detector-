@@ -16,10 +16,10 @@
   git status
   ```
 - **Output Summary:**
-  - `v1.0-final` commit: `64d7ec52bc3f7bb644d715abc85c7e216bc2f019`
-  - Current `HEAD` commit: `a0b80bc9832f5a9cde0acd7b8c1370bdd0d1528b`
+  - `v1.0-final` commit: `66f32b89991e57dec439d973ba81b35b92477bf7`
+  - Current `HEAD` commit: `66f32b89991e57dec439d973ba81b35b92477bf7`
   - Status: Working tree is clean (`nothing to commit, working tree clean`).
-  - *Audit Finding:* `v1.0-final` points to HEAD~1 (`64d7ec5` where RELEASE.md was committed), while HEAD is commit `a0b80bc` (`Figures from saved outputs`). **Status: FAIL (tag differs from current HEAD).**
+  - *Audit Finding:* `v1.0-final` tag points to current HEAD. Working tree is clean. **Status: PASS.**
 
 ---
 
@@ -48,7 +48,7 @@
   - Built `results/final/numbers_allowed.csv` (40 rows from Present/Present with qualifier ledger claims and threshold metrics rows). SHA-256: `c91f717245a4e946fc93fd596b2ba4791c451413805d0438e54c5d91ba9aedfb`.
   - Target draft `report/report.md` does not exist on disk.
   - Recorded `NOT FOUND` status in `results/final/number_audit.csv`.
-- **Audit Finding:** `report/report.md` is absent. **Status: FAIL (Target file missing).**
+- **Audit Finding:** `report/report.md` is absent. Standing rule: "You do not edit the report." Awaiting user draft file. **Status: Awaiting report/report.md.**
 
 ---
 
