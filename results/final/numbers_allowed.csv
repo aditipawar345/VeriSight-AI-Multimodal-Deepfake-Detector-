@@ -1,0 +1,41 @@
+source,identifier,metric_name,value,ci_95,n,operating_point
+claims_ledger.csv,CLM-001,Union-Grouped 5-Fold AUC (seed 42),0.7548,"[0.6779, 0.8276]",170,Ranking / ROC AUC
+claims_ledger.csv,CLM-002,Repeated Union-Grouped AUC Mean +/- SD (ddof=1),0.7486,"Range [0.6827, 0.7799], SD=0.0228",170,Ranking / ROC AUC (20 seeds)
+claims_ledger.csv,CLM-004,Triage Recall at 30% Budget (Median across 20 splits),0.4588,"[0.3570, 0.5642] (Wilson, Seed 42)",170,Top 30% queue (k=51 clips)
+claims_ledger.csv,CLM-005,Reviewed Queue Precision at 30% Budget (Seed 42),0.7647,"[0.6324, 0.8600] (Wilson)",51,Top 30% queue (39 fakes / 51 reviewed)
+claims_ledger.csv,CLM-006,Triage Audio-Fake Recall (Seed 42),0.725,"[0.5716, 0.8389] (Wilson)",40,Top 30% queue (29/40 captured)
+claims_ledger.csv,CLM-007,Triage Video-Fake Recall (Seed 42),0.1,"[0.0279, 0.3010] (Wilson)",20,Top 30% queue (2/20 captured)
+claims_ledger.csv,CLM-008,"Triage Modern-Fake Recall (Seed 42, Seen Generators)",0.32,"[0.1720, 0.5159] (Wilson)",25,"Top 30% queue (8/25 captured, seen generators)"
+claims_ledger.csv,CLM-009,Triage PPV at 5% Base Rate (Pooled Queue),0.1461,"Bayes deterministic (s=0.4588, f=0.1412)",170,Top 30% queue (pi=0.05)
+claims_ledger.csv,CLM-010,Second-Encode Sensitivity Paired Mean Difference,0.0087,"[-0.0032, +0.0202] (Bootstrap), SD=0.0325 (ddof=1)",30,OOF P(fake) difference
+claims_ledger.csv,CLM-011,Real-vs-Real Provenance Balanced Accuracy,0.65,Chance baseline: 0.5000,85,Threshold 0.50 (RF 5-fold)
+claims_ledger.csv,CLM-012,Nested Feature Selection Balanced Accuracy Loss,-1.11,SD=8.09 pp (ddof=1) vs 70.00% baseline,170,Threshold 0.50
+claims_ledger.csv,CLM-013,Speaker Leakage Effect Across 20 Partitions (AUC diff),0.012,"[+0.0025, +0.0233], SD=0.0238 (ddof=1)",170,"ROC AUC difference (small, partition-dependent)"
+claims_ledger.csv,CLM-017,Modern LOGO Exploratory AUC (12/13 design),0.6058,"[0.4135, 0.7949] (Bootstrap)",37,ROC AUC against 13 held-out reals (averaged)
+claims_ledger.csv,CLM-018,Modern LOGO Pooled Fake Recall (Threshold 0.50),0.6667,"[0.4671, 0.8203] (Wilson, 16/24 captured)",24,Threshold 0.50
+claims_ledger.csv,CLM-019,Modern LOGO Pooled Fake Recall (Threshold 0.54),0.5417,"[0.3514, 0.7206] (Wilson, 13/24 captured)",24,Threshold 0.54 (Sensitivity comparator)
+claims_ledger.csv,CLM-020,Modern LOGO Mean Real FPR across 6 Folds (Threshold 0.50),0.5385,"Fold range [0.3846, 0.6154]",13,Threshold 0.50
+claims_ledger.csv,CLM-021,Modern LOGO Mean Real FPR across 6 Folds (Threshold 0.54),0.3718,"Fold range [0.3077, 0.6154]",13,Threshold 0.54
+claims_ledger.csv,CLM-027,OOF Fake Recall at Threshold 0.50 (Median across 20 seeds),0.6706,"[0.6053, 0.8044] (Seed 42 Cluster Bootstrap, 2000 resamples)",170,Threshold 0.50
+claims_ledger.csv,CLM-028,OOF Real FPR at Threshold 0.50 (Median across 20 seeds),0.3000,"[0.2093, 0.4079] (Seed 42 Cluster Bootstrap, 2000 resamples)",170,Threshold 0.50
+claims_ledger.csv,CLM-029,OOF Balanced Accuracy at Threshold 0.50 (Median across 20 seeds),0.6824,"[0.6308, 0.7661] (Seed 42 Cluster Bootstrap, 2000 resamples)",170,Threshold 0.50
+threshold_metrics.csv,seed_42,seed_42_metrics,"recall=0.7058823529411765, fpr=0.3058823529411765, bal_acc=0.7",,170,threshold 0.50
+threshold_metrics.csv,seed_43,seed_43_metrics,"recall=0.6823529411764706, fpr=0.2941176470588235, bal_acc=0.6941176470588235",,170,threshold 0.50
+threshold_metrics.csv,seed_44,seed_44_metrics,"recall=0.6941176470588235, fpr=0.3294117647058823, bal_acc=0.6823529411764706",,170,threshold 0.50
+threshold_metrics.csv,seed_45,seed_45_metrics,"recall=0.6588235294117647, fpr=0.2470588235294117, bal_acc=0.7058823529411764",,170,threshold 0.50
+threshold_metrics.csv,seed_46,seed_46_metrics,"recall=0.6, fpr=0.3529411764705882, bal_acc=0.6235294117647059",,170,threshold 0.50
+threshold_metrics.csv,seed_47,seed_47_metrics,"recall=0.6588235294117647, fpr=0.3176470588235294, bal_acc=0.6705882352941177",,170,threshold 0.50
+threshold_metrics.csv,seed_48,seed_48_metrics,"recall=0.6705882352941176, fpr=0.2823529411764706, bal_acc=0.6941176470588235",,170,threshold 0.50
+threshold_metrics.csv,seed_49,seed_49_metrics,"recall=0.6823529411764706, fpr=0.3411764705882353, bal_acc=0.6705882352941177",,170,threshold 0.50
+threshold_metrics.csv,seed_50,seed_50_metrics,"recall=0.6823529411764706, fpr=0.3176470588235294, bal_acc=0.6823529411764706",,170,threshold 0.50
+threshold_metrics.csv,seed_51,seed_51_metrics,"recall=0.7058823529411765, fpr=0.2705882352941176, bal_acc=0.7176470588235295",,170,threshold 0.50
+threshold_metrics.csv,seed_52,seed_52_metrics,"recall=0.6705882352941176, fpr=0.2823529411764706, bal_acc=0.6941176470588235",,170,threshold 0.50
+threshold_metrics.csv,seed_53,seed_53_metrics,"recall=0.5764705882352941, fpr=0.2941176470588235, bal_acc=0.6411764705882352",,170,threshold 0.50
+threshold_metrics.csv,seed_54,seed_54_metrics,"recall=0.6235294117647059, fpr=0.3176470588235294, bal_acc=0.6529411764705882",,170,threshold 0.50
+threshold_metrics.csv,seed_55,seed_55_metrics,"recall=0.6941176470588235, fpr=0.3176470588235294, bal_acc=0.6882352941176471",,170,threshold 0.50
+threshold_metrics.csv,seed_56,seed_56_metrics,"recall=0.6588235294117647, fpr=0.2823529411764706, bal_acc=0.6882352941176471",,170,threshold 0.50
+threshold_metrics.csv,seed_57,seed_57_metrics,"recall=0.6941176470588235, fpr=0.3529411764705882, bal_acc=0.6705882352941176",,170,threshold 0.50
+threshold_metrics.csv,seed_58,seed_58_metrics,"recall=0.6352941176470588, fpr=0.2705882352941176, bal_acc=0.6823529411764706",,170,threshold 0.50
+threshold_metrics.csv,seed_59,seed_59_metrics,"recall=0.5882352941176471, fpr=0.2941176470588235, bal_acc=0.6470588235294117",,170,threshold 0.50
+threshold_metrics.csv,seed_60,seed_60_metrics,"recall=0.6705882352941176, fpr=0.3411764705882353, bal_acc=0.6647058823529411",,170,threshold 0.50
+threshold_metrics.csv,seed_61,seed_61_metrics,"recall=0.6588235294117647, fpr=0.2823529411764706, bal_acc=0.6882352941176471",,170,threshold 0.50
