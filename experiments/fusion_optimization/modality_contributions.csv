@@ -1,0 +1,6 @@
+,Audio_Weight,Video_Weight,Text_Weight,SyncNet_Weight
+Exp A: Audio-Only,100.0,0.0,0.0,0.0
+Exp B: Video-Only,0.0,100.0,0.0,0.0
+Exp C: Audio + Video,80.94,19.06,0.0,0.0
+Exp D: Audio + Video + Text,74.49,16.87,8.65,0.0
+Exp E: Production 50-Feat,69.93,17.52,9.46,3.09

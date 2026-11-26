@@ -1,0 +1,5 @@
+Category,Count,Type,Target_Metric,Visual_ConfigC,Audio_Only,Early_Fusion_VA,Stacking_LR,RAGS_Gated
+Audio Swap / Fake Audio,40,Manipulated,Recall,0.5,0.925,0.95,0.875,0.95
+Authentic Video,85,Authentic,Specificity,0.6353,0.7294,0.7176,0.7294,0.6824
+TalkingHeadBench (AI Avatar),25,Manipulated,Recall,0.76,0.4,0.56,0.64,0.8
+Wav2Lip / Video Fake,20,Manipulated,Recall,0.7,0.3,0.45,0.45,0.45

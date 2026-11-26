@@ -42,6 +42,7 @@ from src.config import (
 from src.pipeline.preprocess import normalize_video
 from src.video.extract_features import LIP_LANDMARK_INDICES, compute_mar
 from src.video.train_classifier import build_feature_vector, FEATURE_NAMES
+from src.video.face_tracker import RobustFaceTracker
 from src.audit.extract_transcoded_features import (
     audio_feature_names, extract_audio_features, extract_text_features,
     TEXT_FEAT_NAMES, VIDEO_HEADER, MFCC_SR, SR, N_MFCC
@@ -159,43 +160,37 @@ def predict(video_path: str) -> dict:
                 if rms_mean > 0.001:
                     has_speech = True
 
-        # Step 3: Video kinematics (FaceLandmarker, cap at 450 frames = 18s at 25fps)
+        # Step 3: Video kinematics with RobustFaceTracker (automatic detection, multi-face tracking & intelligent coasting)
         t0 = time.time()
-        cap = cv2.VideoCapture(norm_mp4)
-        fps = cap.get(cv2.CAP_PROP_FPS) or 25.0
-        dt = 1000.0 / fps
-        total_frames = 0
-        frames_with_face = 0
-        ts = 0.0
-        lm = build_landmarker()
-
         vid_csv_path = os.path.join(temp_dir, "video_features.csv")
-        import csv
-        with open(vid_csv_path, "w", newline="") as f:
-            writer = csv.writer(f)
-            writer.writerow(VIDEO_HEADER)
-            while cap.isOpened() and total_frames < 450:
-                ret, frame = cap.read()
-                if not ret:
-                    break
-                total_frames += 1
-                rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
-                img = mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb)
-                res = lm.detect_for_video(img, int(ts))
-                if res.face_landmarks:
-                    frames_with_face += 1
-                    pts = res.face_landmarks[0]
-                    mar = compute_mar(pts)
-                    xs = [pts[i].x for i in LIP_LANDMARK_INDICES]
-                    ys = [pts[i].y for i in LIP_LANDMARK_INDICES]
-                    writer.writerow([total_frames, round(ts, 1), round(mar, 5)] + xs + ys)
-                ts += dt
+        tracker = RobustFaceTracker(
+            model_path=str(FACE_LANDMARKER_PATH),
+            max_faces=4,
+            min_detection_confidence=0.25,
+            max_coasting_gap=6,
+            target_processing_dim=720
+        )
 
-        cap.release()
-        lm.close()
-        timings["video_kinematics_s"] = round(time.time() - t0, 3)
+        # Primary pass directly on the uploaded video (preserves native aspect ratio and high resolution)
+        tracking_result = tracker.track_video(
+            video_path=str(v_path),
+            max_frames=450,
+            output_csv_path=vid_csv_path
+        )
 
-        face_tracked_ratio = frames_with_face / total_frames if total_frames > 0 else 0.0
+        # Fallback to normalized mp4 only if native video decoding returned 0 frames
+        if tracking_result.total_frames == 0 and os.path.exists(norm_mp4):
+            tracking_result = tracker.track_video(
+                video_path=str(norm_mp4),
+                max_frames=450,
+                output_csv_path=vid_csv_path
+            )
+
+        total_frames = tracking_result.total_frames
+        frames_with_face = tracking_result.tracked_frames
+        face_tracked_ratio = tracking_result.coverage
+        timings["video_kinematics_s"] = tracking_result.timings_s.get("face_tracking_s", round(time.time() - t0, 3))
+
         vid_feats = build_feature_vector(vid_csv_path) if frames_with_face >= 10 else None
 
         # Step 4: Whisper transcription & NLP text features
@@ -237,7 +232,14 @@ def predict(video_path: str) -> dict:
             "frames_with_face": frames_with_face,
             "has_speech": has_speech,
             "speech_duration_s": round(speech_duration_s, 2),
-            "duration_s": round(duration_s, 2)
+            "duration_s": round(duration_s, 2),
+            "primary_track_id": tracking_result.primary_track_id,
+            "total_faces_detected": tracking_result.total_tracks_found,
+            "tracking_diagnostics": {
+                "coverage_pct": round(face_tracked_ratio * 100, 1),
+                "is_tracking_valid": tracking_result.is_valid,
+                "tracking_reasons": tracking_result.reasons,
+            }
         }
 
         reasons = []
@@ -251,9 +253,12 @@ def predict(video_path: str) -> dict:
             is_reliable = False
             reasons.append("no speech detected in audio")
 
-        if face_tracked_ratio < 0.50:
+        if not tracking_result.is_valid or face_tracked_ratio < 0.50:
             is_reliable = False
-            reasons.append("face tracking is below 50% of analysed frames")
+            if tracking_result.reasons:
+                reasons.extend(tracking_result.reasons)
+            else:
+                reasons.append("face tracking is below 50% of analysed frames")
 
         if has_audio and speech_duration_s < 3.0:
             is_reliable = False
@@ -342,6 +347,7 @@ def predict(video_path: str) -> dict:
 
         # Determine label based on frozen threshold
         if is_reliable:
+            final_p_fake = round(p_fake, 4)
             if p_fake >= optimal_th:
                 verdict = "flagged"
                 reasons.append(f"Score ({p_fake*100:.1f}%) is at or above the decision threshold ({optimal_th*100:.1f}%)")
@@ -350,12 +356,14 @@ def predict(video_path: str) -> dict:
                 reasons.append(f"Score ({p_fake*100:.1f}%) is below the decision threshold ({optimal_th*100:.1f}%)")
         else:
             verdict = "cannot_assess"
+            final_p_fake = None  # Do not present an unvalidated score as a confirmed final assessment
 
         timings["total_pipeline_s"] = round(time.time() - start_total_time, 3)
 
         return {
             "verdict": verdict,
-            "p_fake": round(p_fake, 4),
+            "p_fake": final_p_fake,
+            "raw_unvalidated_p_fake": round(p_fake, 4) if not is_reliable else None,
             "per_modality_scores": per_modality_scores,
             "reliability": reliability,
             "reasons": reasons,

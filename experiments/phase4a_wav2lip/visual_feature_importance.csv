@@ -1,0 +1,15 @@
+Feature,RF_Importance,GB_Importance,Ensemble_Average,Cumulative
+vid_mar_min,0.1377,0.1794,0.1586,0.1586
+vid_motion_direction_entropy,0.1131,0.1276,0.1203,0.2789
+vid_texture_laplacian_mean,0.1099,0.1179,0.1139,0.3928
+vid_ear_mean,0.1015,0.1049,0.1032,0.496
+vid_lip_jitter_mean,0.0712,0.0984,0.0848,0.5808
+vid_landmark_stability,0.0716,0.0693,0.0704,0.6512
+vid_frame_diff_std,0.0574,0.0616,0.0595,0.7107
+vid_motion_mag_std,0.0625,0.0534,0.0579,0.7686
+vid_mouth_motion_ratio,0.0461,0.0577,0.0519,0.8205
+vid_motion_mag_mean,0.0546,0.0287,0.0416,0.8621
+vid_mar_range,0.0422,0.0329,0.0375,0.8996
+vid_lip_velocity_std,0.0468,0.0241,0.0354,0.935
+vid_ear_std,0.0498,0.0163,0.0331,0.9681
+vid_mar_std,0.0357,0.028,0.0318,0.9999

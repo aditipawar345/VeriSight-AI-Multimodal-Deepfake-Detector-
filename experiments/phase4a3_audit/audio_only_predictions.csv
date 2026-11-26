@@ -1,0 +1,301 @@
+clip_id,split_label,target_class,prob_audio_fake,pred_audio_class,correct_audio
+Phase4A2_Real_African_men_id00076_00109,Real,0,0.235,0,1
+Phase4A2_Real_African_men_id00166_00010,Real,0,0.41,0,1
+Phase4A2_Real_African_men_id00173_00118,Real,0,0.46,0,1
+Phase4A2_Real_African_men_id00475_00099,Real,0,0.38,0,1
+Phase4A2_Real_African_men_id00476_00109,Real,0,0.275,0,1
+Phase4A2_Real_African_men_id00518_00031,Real,0,0.29,0,1
+Phase4A2_Real_African_men_id00701_00092,Real,0,0.21,0,1
+Phase4A2_Real_African_men_id00761_00072,Real,0,0.17,0,1
+Phase4A2_Real_African_men_id00781_00092,Real,0,0.435,0,1
+Phase4A2_Real_African_men_id00987_00160,Real,0,0.445,0,1
+Phase4A2_Real_African_women_id00359_00053,Real,0,0.28,0,1
+Phase4A2_Real_African_women_id00460_00005,Real,0,0.51,1,0
+Phase4A2_Real_African_women_id00568_00384,Real,0,0.18,0,1
+Phase4A2_Real_African_women_id00577_00010,Real,0,0.295,0,1
+Phase4A2_Real_Caucasian (American)_men_id00018_00181,Real,0,0.105,0,1
+Phase4A2_Real_Caucasian (American)_men_id00029_00288,Real,0,0.48,0,1
+Phase4A2_Real_Caucasian (American)_men_id00049_00118,Real,0,0.355,0,1
+Phase4A2_Real_Caucasian (American)_men_id00052_00015,Real,0,0.255,0,1
+Phase4A2_Real_Caucasian (American)_men_id00169_00021,Real,0,0.27,0,1
+Phase4A2_Real_Caucasian (American)_men_id00179_00143,Real,0,0.635,1,0
+Phase4A2_Real_Caucasian (American)_men_id00184_00241,Real,0,0.4,0,1
+Phase4A2_Real_Caucasian (American)_men_id00243_00037,Real,0,0.575,1,0
+Phase4A2_Real_Caucasian (American)_men_id00264_00257,Real,0,0.295,0,1
+Phase4A2_Real_Caucasian (American)_men_id00345_00243,Real,0,0.33,0,1
+Phase4A2_Real_Caucasian (American)_men_id00529_00409,Real,0,0.32,0,1
+Phase4A2_Real_Caucasian (American)_men_id00696_00005,Real,0,0.575,1,0
+Phase4A2_Real_Caucasian (American)_men_id00708_00043,Real,0,0.655,1,0
+Phase4A2_Real_Caucasian (American)_men_id00775_00092,Real,0,0.445,0,1
+Phase4A2_Real_Caucasian (American)_men_id00777_00160,Real,0,0.44,0,1
+Phase4A2_Real_Caucasian (American)_men_id00943_00304,Real,0,0.35,0,1
+Phase4A2_Real_Caucasian (American)_men_id00945_00107,Real,0,0.29,0,1
+Phase4A2_Real_Caucasian (American)_men_id00971_00253,Real,0,0.205,0,1
+Phase4A2_Real_Caucasian (American)_men_id01035_00012,Real,0,0.325,0,1
+Phase4A2_Real_Caucasian (American)_men_id01042_00154,Real,0,0.22,0,1
+Phase4A2_Real_Caucasian (American)_men_id01044_00336,Real,0,0.545,1,0
+Phase4A2_Real_Caucasian (American)_men_id01096_00037,Real,0,0.56,1,0
+Phase4A2_Real_Caucasian (American)_women_id00025_00025,Real,0,0.39,0,1
+Phase4A2_Real_Caucasian (American)_women_id00097_00162,Real,0,0.15,0,1
+Phase4A2_Real_Caucasian (American)_women_id00098_00004,Real,0,0.3,0,1
+Phase4A2_Real_Caucasian (American)_women_id00100_00028,Real,0,0.195,0,1
+Phase4A2_Real_Caucasian (American)_women_id00145_00043,Real,0,0.425,0,1
+Phase4A2_Real_Caucasian (American)_women_id00180_00206,Real,0,0.45,0,1
+Phase4A2_Real_Caucasian (American)_women_id00190_00072,Real,0,0.405,0,1
+Phase4A2_Real_Caucasian (American)_women_id00261_00048,Real,0,0.26,0,1
+Phase4A2_Real_Caucasian (American)_women_id00291_00052,Real,0,0.52,1,0
+Phase4A2_Real_Caucasian (American)_women_id00381_00030,Real,0,0.32,0,1
+Phase4A2_Real_Caucasian (American)_women_id00383_00171,Real,0,0.41,0,1
+Phase4A2_Real_Caucasian (American)_women_id00385_00439,Real,0,0.205,0,1
+Phase4A2_Real_Caucasian (American)_women_id00418_00052,Real,0,0.38,0,1
+Phase4A2_Real_Caucasian (American)_women_id00458_00072,Real,0,0.345,0,1
+Phase4A2_Real_Caucasian (American)_women_id00462_00143,Real,0,0.565,1,0
+Phase4A2_Real_Caucasian (American)_women_id00555_00005,Real,0,0.415,0,1
+Phase4A2_Real_Caucasian (American)_women_id00575_00092,Real,0,0.1,0,1
+Phase4A2_Real_Caucasian (American)_women_id00616_00305,Real,0,0.18,0,1
+Phase4A2_Real_Caucasian (American)_women_id00618_00195,Real,0,0.175,0,1
+Phase4A2_Real_Caucasian (American)_women_id00680_00110,Real,0,0.33,0,1
+Phase4A2_Real_Caucasian (American)_women_id00752_00340,Real,0,0.39,0,1
+Phase4A2_Real_Caucasian (American)_women_id00835_00195,Real,0,0.315,0,1
+Phase4A2_Real_Caucasian (American)_women_id00842_00043,Real,0,0.48,0,1
+Phase4A2_Real_Caucasian (American)_women_id01004_00028,Real,0,0.415,0,1
+Phase4A2_Real_Caucasian (American)_women_id01005_00028,Real,0,0.545,1,0
+Phase4A2_Real_Caucasian (American)_women_id01075_00160,Real,0,0.11,0,1
+Phase4A2_Real_Caucasian (American)_women_id01091_00236,Real,0,0.315,0,1
+Phase4A2_Real_Asian (East)_men_id00560_00041,Real,0,0.585,1,0
+Phase4A2_Real_Asian (East)_men_id00597_00019,Real,0,0.225,0,1
+Phase4A2_Real_Asian (East)_men_id00740_00015,Real,0,0.315,0,1
+Phase4A2_Real_Asian (East)_men_id00863_00069,Real,0,0.21,0,1
+Phase4A2_Real_Asian (East)_women_id00137_00025,Real,0,0.325,0,1
+Phase4A2_Real_Asian (East)_women_id00363_00014,Real,0,0.27,0,1
+Phase4A2_Real_Asian (East)_women_id00430_00209,Real,0,0.1,0,1
+Phase4A2_Real_Asian (East)_women_id00566_00032,Real,0,0.35,0,1
+Phase4A2_Real_Asian (East)_women_id00582_00006,Real,0,0.13,0,1
+Phase4A2_Real_Asian (East)_women_id00763_00074,Real,0,0.3,0,1
+Phase4A2_Real_Asian (East)_women_id00935_00005,Real,0,0.335,0,1
+Phase4A2_Real_Caucasian (European)_men_id00183_00015,Real,0,0.315,0,1
+Phase4A2_Real_Caucasian (European)_men_id00185_00015,Real,0,0.455,0,1
+Phase4A2_Real_Caucasian (European)_men_id00186_00120,Real,0,0.69,1,0
+Phase4A2_Real_Caucasian (European)_men_id00187_00360,Real,0,0.33,0,1
+Phase4A2_Real_Caucasian (European)_men_id00192_00078,Real,0,0.37,0,1
+Phase4A2_Real_Caucasian (European)_men_id00225_00078,Real,0,0.305,0,1
+Phase4A2_Real_Caucasian (European)_men_id00241_00015,Real,0,0.145,0,1
+Phase4A2_Real_Caucasian (European)_men_id00253_00021,Real,0,0.395,0,1
+Phase4A2_Real_Caucasian (European)_men_id00265_00130,Real,0,0.305,0,1
+Phase4A2_Real_Caucasian (European)_men_id00305_00113,Real,0,0.49,0,1
+Phase4A2_Real_Caucasian (European)_men_id00306_00015,Real,0,0.315,0,1
+Phase4A2_Real_Caucasian (European)_men_id00358_00217,Real,0,0.69,1,0
+Phase4A2_Real_Caucasian (European)_men_id00368_00078,Real,0,0.35,0,1
+Phase4A2_Real_Caucasian (European)_men_id00415_00017,Real,0,0.33,0,1
+Phase4A2_Real_Caucasian (European)_men_id00498_00014,Real,0,0.31,0,1
+Phase4A2_Real_Caucasian (European)_men_id00519_00028,Real,0,0.365,0,1
+Phase4A2_Real_Caucasian (European)_men_id00535_00005,Real,0,0.57,1,0
+Phase4A2_Real_Caucasian (European)_men_id00548_00015,Real,0,0.28,0,1
+Phase4A2_Real_Caucasian (European)_men_id00554_00028,Real,0,0.445,0,1
+Phase4A2_Real_Caucasian (European)_men_id00594_00005,Real,0,0.175,0,1
+Phase4A2_Real_Caucasian (European)_men_id00694_00340,Real,0,0.435,0,1
+Phase4A2_Real_Caucasian (European)_men_id00909_00037,Real,0,0.39,0,1
+Phase4A2_Real_Caucasian (European)_men_id00919_00063,Real,0,0.78,1,0
+Phase4A2_Real_Caucasian (European)_men_id00999_00028,Real,0,0.58,1,0
+Phase4A2_Real_Caucasian (European)_men_id01051_00322,Real,0,0.285,0,1
+Phase4A2_Real_Caucasian (European)_men_id01058_00005,Real,0,0.29,0,1
+Phase4A2_Real_Caucasian (European)_men_id01098_00044,Real,0,0.405,0,1
+Phase4A2_Real_Caucasian (European)_men_id01099_00206,Real,0,0.495,0,1
+Phase4A2_Real_Caucasian (European)_men_id01102_00197,Real,0,0.365,0,1
+Phase4A2_Real_Caucasian (European)_women_id00042_00028,Real,0,0.43,0,1
+Phase4A2_Real_Caucasian (European)_women_id00071_00014,Real,0,0.315,0,1
+Phase4A2_Real_Caucasian (European)_women_id00232_00025,Real,0,0.205,0,1
+Phase4A2_Real_Caucasian (European)_women_id00234_00063,Real,0,0.165,0,1
+Phase4A2_Real_Caucasian (European)_women_id00271_00028,Real,0,0.35,0,1
+Phase4A2_Real_Caucasian (European)_women_id00287_00005,Real,0,0.315,0,1
+Phase4A2_Real_Caucasian (European)_women_id00325_00015,Real,0,0.325,0,1
+Phase4A2_Real_Caucasian (European)_women_id00328_00092,Real,0,0.485,0,1
+Phase4A2_Real_Caucasian (European)_women_id00330_00118,Real,0,0.145,0,1
+Phase4A2_Real_Caucasian (European)_women_id00373_00028,Real,0,0.635,1,0
+Phase4A2_Real_Caucasian (European)_women_id00374_00311,Real,0,0.42,0,1
+Phase4A2_Real_Caucasian (European)_women_id00395_00420,Real,0,0.325,0,1
+Phase4A2_Real_Caucasian (European)_women_id00434_00046,Real,0,0.135,0,1
+Phase4A2_Real_Caucasian (European)_women_id00491_00122,Real,0,0.185,0,1
+Phase4A2_Real_Caucasian (European)_women_id00495_00027,Real,0,0.47,0,1
+Phase4A2_Real_Caucasian (European)_women_id00496_00015,Real,0,0.48,0,1
+Phase4A2_Real_Caucasian (European)_women_id00581_00010,Real,0,0.11,0,1
+Phase4A2_Real_Caucasian (European)_women_id00589_00130,Real,0,0.735,1,0
+Phase4A2_Real_Caucasian (European)_women_id00591_00001,Real,0,0.405,0,1
+Phase4A2_Real_Caucasian (European)_women_id00633_00088,Real,0,0.245,0,1
+Phase4A2_Real_Caucasian (European)_women_id00634_00078,Real,0,0.385,0,1
+Phase4A2_Real_Caucasian (European)_women_id00735_00037,Real,0,0.3,0,1
+Phase4A2_Real_Caucasian (European)_women_id00813_00169,Real,0,0.26,0,1
+Phase4A2_Real_Caucasian (European)_women_id00823_00125,Real,0,0.21,0,1
+Phase4A2_Real_Caucasian (European)_women_id00897_00005,Real,0,0.2,0,1
+Phase4A2_Real_Caucasian (European)_women_id01001_00086,Real,0,0.38,0,1
+Phase4A2_Real_Caucasian (European)_women_id01002_00043,Real,0,0.18,0,1
+Phase4A2_Real_Caucasian (European)_women_id01018_00072,Real,0,0.365,0,1
+Phase4A2_Real_Asian (South)_men_id00032_00028,Real,0,0.58,1,0
+Phase4A2_Real_Asian (South)_men_id00078_00114,Real,0,0.29,0,1
+Phase4A2_Real_Asian (South)_men_id00082_00052,Real,0,0.47,0,1
+Phase4A2_Real_Asian (South)_men_id00350_00015,Real,0,0.335,0,1
+Phase4A2_Real_Asian (South)_men_id00414_00052,Real,0,0.35,0,1
+Phase4A2_Real_Asian (South)_men_id00459_00382,Real,0,0.47,0,1
+Phase4A2_Real_Asian (South)_men_id00732_00118,Real,0,0.25,0,1
+Phase4A2_Real_Asian (South)_men_id00745_00165,Real,0,0.33,0,1
+Phase4A2_Real_Asian (South)_men_id00769_00015,Real,0,0.235,0,1
+Phase4A2_Real_Asian (South)_men_id00773_00038,Real,0,0.525,1,0
+Phase4A2_Real_Asian (South)_men_id00816_00118,Real,0,0.46,0,1
+Phase4A2_Real_Asian (South)_men_id00860_00154,Real,0,0.425,0,1
+Phase4A2_Real_Asian (South)_women_id00043_00135,Real,0,0.275,0,1
+Phase4A2_Real_Asian (South)_women_id00235_00052,Real,0,0.415,0,1
+Phase4A2_Real_Asian (South)_women_id00417_00069,Real,0,0.23,0,1
+Phase4A2_Real_Asian (South)_women_id00461_00043,Real,0,0.485,0,1
+Phase4A2_Real_Asian (South)_women_id00488_00028,Real,0,0.395,0,1
+Phase4A2_Real_Asian (South)_women_id00739_00005,Real,0,0.27,0,1
+Phase4A2_Real_Asian (South)_women_id01026_00083,Real,0,0.255,0,1
+Phase4A2_Fake_African_men_id01171_00053_id01171_wavtolip,Fake,1,0.53,1,1
+Phase4A2_Fake_African_men_id01207_00320_id01544_wavtolip,Fake,1,0.535,1,1
+Phase4A2_Fake_African_men_id01521_00109_id01544_wavtolip,Fake,1,0.495,0,0
+Phase4A2_Fake_African_men_id01530_00002_id01521_wavtolip,Fake,1,0.365,0,0
+Phase4A2_Fake_African_men_id01544_00044_id01544_wavtolip,Fake,1,0.495,0,0
+Phase4A2_Fake_African_men_id01598_00044_id01171_wavtolip,Fake,1,0.5,1,1
+Phase4A2_Fake_African_men_id01610_00090_id01521_wavtolip,Fake,1,0.365,0,0
+Phase4A2_Fake_African_men_id01691_00045_id01207_wavtolip,Fake,1,0.32,0,0
+Phase4A2_Fake_African_men_id01717_00005_id01171_wavtolip,Fake,1,0.53,1,1
+Phase4A2_Fake_African_men_id01779_00010_id01171_wavtolip,Fake,1,0.5,1,1
+Phase4A2_Fake_African_men_id01856_00006_id01691_wavtolip,Fake,1,0.54,1,1
+Phase4A2_Fake_African_men_id01920_00099_id01171_wavtolip,Fake,1,0.5,1,1
+Phase4A2_Fake_African_men_id01933_00028_id01530_wavtolip,Fake,1,0.51,1,1
+Phase4A2_Fake_African_men_id01972_00078_id01171_wavtolip,Fake,1,0.515,1,1
+Phase4A2_Fake_African_men_id01995_00071_id01521_wavtolip,Fake,1,0.365,0,0
+Phase4A2_Fake_African_men_id02040_00476_id01530_wavtolip,Fake,1,0.535,1,1
+Phase4A2_Fake_African_men_id02051_00015_id01530_wavtolip,Fake,1,0.535,1,1
+Phase4A2_Fake_African_men_id02296_00019_id01521_wavtolip,Fake,1,0.365,0,0
+Phase4A2_Fake_African_men_id02316_00094_id01610_wavtolip,Fake,1,0.3,0,0
+Phase4A2_Fake_African_men_id02494_00050_id01171_wavtolip,Fake,1,0.52,1,1
+Phase4A2_Fake_African_women_id01532_00065_id02586_wavtolip,Fake,1,0.34,0,0
+Phase4A2_Fake_African_women_id01661_00059_id01661_wavtolip,Fake,1,0.33,0,0
+Phase4A2_Fake_African_women_id01783_00015_id02617_wavtolip,Fake,1,0.625,1,1
+Phase4A2_Fake_African_women_id01838_00126_id02301_wavtolip,Fake,1,0.55,1,1
+Phase4A2_Fake_African_women_id01907_00148_id01532_wavtolip,Fake,1,0.205,0,0
+Phase4A2_Fake_African_women_id02071_00195_id02838_wavtolip,Fake,1,0.595,1,1
+Phase4A2_Fake_African_women_id02301_00092_id01661_wavtolip,Fake,1,0.335,0,0
+Phase4A2_Fake_African_women_id02508_00083_id01907_wavtolip,Fake,1,0.195,0,0
+Phase4A2_Fake_African_women_id02586_00042_id02301_wavtolip,Fake,1,0.52,1,1
+Phase4A2_Fake_African_women_id02617_00028_id01532_wavtolip,Fake,1,0.095,0,0
+Phase4A2_Fake_African_women_id02838_00080_id02301_wavtolip,Fake,1,0.55,1,1
+Phase4A2_Fake_African_women_id02948_00298_id02586_wavtolip,Fake,1,0.34,0,0
+Phase4A2_Fake_African_women_id03103_00130_id01783_wavtolip,Fake,1,0.345,0,0
+Phase4A2_Fake_African_women_id03713_00249_id01907_wavtolip,Fake,1,0.265,0,0
+Phase4A2_Fake_African_women_id04055_00001_id01907_wavtolip,Fake,1,0.25,0,0
+Phase4A2_Fake_African_women_id04376_00181_id02071_wavtolip,Fake,1,0.17,0,0
+Phase4A2_Fake_African_women_id04540_00078_id04055_wavtolip,Fake,1,0.3,0,0
+Phase4A2_Fake_African_women_id04689_00005_id01532_wavtolip,Fake,1,0.095,0,0
+Phase4A2_Fake_African_women_id04736_00083_id02071_wavtolip,Fake,1,0.17,0,0
+Phase4A2_Fake_African_women_id04939_00174_id01532_wavtolip,Fake,1,0.095,0,0
+Phase4A2_Fake_African_women_id05231_00149_id01783_wavtolip,Fake,1,0.51,1,1
+Phase4A2_Fake_African_women_id05235_00052_id01661_wavtolip,Fake,1,0.3,0,0
+Phase4A2_Fake_African_women_id05252_00052_id01661_wavtolip,Fake,1,0.3,0,0
+Phase4A2_Fake_African_women_id05980_00143_id01838_wavtolip,Fake,1,0.39,0,0
+Phase4A2_Fake_Caucasian (American)_men_id01105_00083_id01201_wavtolip,Fake,1,0.76,1,1
+Phase4A2_Fake_Caucasian (American)_men_id01163_00195_id01239_wavtolip,Fake,1,0.5,1,1
+Phase4A2_Fake_Caucasian (American)_men_id01172_00015_id01105_wavtolip,Fake,1,0.415,0,0
+Phase4A2_Fake_Caucasian (American)_men_id01175_00025_id01105_wavtolip,Fake,1,0.47,0,0
+Phase4A2_Fake_Caucasian (American)_men_id01182_00167_id01163_wavtolip,Fake,1,0.395,0,0
+Phase4A2_Fake_Caucasian (American)_men_id01192_00217_id01201_wavtolip,Fake,1,0.785,1,1
+Phase4A2_Fake_Caucasian (American)_men_id01201_00028_id01105_wavtolip,Fake,1,0.395,0,0
+Phase4A2_Fake_Caucasian (American)_men_id01210_00283_id01182_wavtolip,Fake,1,0.32,0,0
+Phase4A2_Fake_Caucasian (American)_men_id01211_00023_id01163_wavtolip,Fake,1,0.395,0,0
+Phase4A2_Fake_Caucasian (American)_men_id01239_00280_id01175_wavtolip,Fake,1,0.325,0,0
+Phase4A2_Fake_Caucasian (American)_men_id03525_00048_id01163_wavtolip,Fake,1,0.395,0,0
+Phase4A2_Fake_Caucasian (American)_men_id03668_00143_id01172_wavtolip,Fake,1,0.6,1,1
+Phase4A2_Fake_Caucasian (American)_men_id03678_00078_id01182_wavtolip,Fake,1,0.35,0,0
+Phase4A2_Fake_Caucasian (American)_men_id03757_00149_id01239_wavtolip,Fake,1,0.495,0,0
+Phase4A2_Fake_Caucasian (American)_men_id04034_00009_id01192_wavtolip,Fake,1,0.555,1,1
+Phase4A2_Fake_Caucasian (American)_men_id04216_00470_id01210_wavtolip,Fake,1,0.15,0,0
+Phase4A2_Fake_Caucasian (American)_men_id04219_00130_id01105_wavtolip,Fake,1,0.51,1,1
+Phase4A2_Fake_Caucasian (American)_women_id01217_00005_id03707_wavtolip,Fake,1,0.405,0,0
+Phase4A2_Fake_Caucasian (American)_women_id01223_00255_id01216_wavtolip,Fake,1,0.54,1,1
+Phase4A2_Fake_Caucasian (American)_women_id01225_00300_id01231_wavtolip,Fake,1,0.415,0,0
+Phase4A2_Fake_Caucasian (American)_women_id01231_00015_id01225_wavtolip,Fake,1,0.245,0,0
+Phase4A2_Fake_Caucasian (American)_women_id01245_00028_id01216_wavtolip,Fake,1,0.46,0,0
+Phase4A2_Fake_Caucasian (American)_women_id01248_00005_id01216_wavtolip,Fake,1,0.51,1,1
+Phase4A2_Fake_Caucasian (American)_women_id02466_00136_id01217_wavtolip,Fake,1,0.425,0,0
+Phase4A2_Fake_Caucasian (American)_women_id03605_00048_id01231_wavtolip,Fake,1,0.415,0,0
+Phase4A2_Fake_Caucasian (American)_women_id03707_00055_id01225_wavtolip,Fake,1,0.245,0,0
+Phase4A2_Fake_Caucasian (American)_women_id03781_00113_id01225_wavtolip,Fake,1,0.25,0,0
+Phase4A2_Fake_Asian (East)_men_id01204_00092_id03028_wavtolip,Fake,1,0.645,1,1
+Phase4A2_Fake_Asian (East)_men_id01212_00183_id01212_wavtolip,Fake,1,0.34,0,0
+Phase4A2_Fake_Asian (East)_men_id01215_00001_id02493_wavtolip,Fake,1,0.345,0,0
+Phase4A2_Fake_Asian (East)_men_id01589_00017_id02493_wavtolip,Fake,1,0.31,0,0
+Phase4A2_Fake_Asian (East)_men_id02493_00073_id03168_wavtolip,Fake,1,0.5,1,1
+Phase4A2_Fake_Asian (East)_men_id02561_02561_id01589_wavtolip,Fake,1,0.34,0,0
+Phase4A2_Fake_Asian (East)_men_id03028_00466_id04687_wavtolip,Fake,1,0.605,1,1
+Phase4A2_Fake_Asian (East)_men_id03168_03168_id02493_wavtolip,Fake,1,0.355,0,0
+Phase4A2_Fake_Asian (East)_men_id03889_00052_id01212_wavtolip,Fake,1,0.345,0,0
+Phase4A2_Fake_Asian (East)_men_id04111_00015_id01215_wavtolip,Fake,1,0.49,0,0
+Phase4A2_Fake_Asian (East)_men_id04222_00078_id03889_wavtolip,Fake,1,0.2,0,0
+Phase4A2_Fake_Asian (East)_men_id04687_00066_id01589_wavtolip,Fake,1,0.52,1,1
+Phase4A2_Fake_Asian (East)_men_id04691_1_id04687_wavtolip,Fake,1,0.605,1,1
+Phase4A2_Fake_Asian (East)_men_id04726_00245_id01212_wavtolip,Fake,1,0.24,0,0
+Phase4A2_Fake_Asian (East)_men_id05268_00010_id01204_wavtolip,Fake,1,0.31,0,0
+Phase4A2_Fake_Asian (East)_men_id05383_00015_id02493_wavtolip,Fake,1,0.355,0,0
+Phase4A2_Fake_Asian (East)_men_id05479_05479_id03028_wavtolip,Fake,1,0.6,1,1
+Phase4A2_Fake_Asian (East)_men_id06152_06152_id05383_wavtolip,Fake,1,0.32,0,0
+Phase4A2_Fake_Asian (East)_men_id06269_00005_id02493_wavtolip,Fake,1,0.36,0,0
+Phase4A2_Fake_Asian (East)_women_id01281_00040_id02587_wavtolip,Fake,1,0.38,0,0
+Phase4A2_Fake_Asian (East)_women_id01451_00099_id01451_wavtolip,Fake,1,0.24,0,0
+Phase4A2_Fake_Asian (East)_women_id02587_00020_id01281_wavtolip,Fake,1,0.28,0,0
+Phase4A2_Fake_Asian (East)_women_id03211_00032_id02587_wavtolip,Fake,1,0.38,0,0
+Phase4A2_Fake_Asian (East)_women_id03379_00032_id01281_wavtolip,Fake,1,0.31,0,0
+Phase4A2_Fake_Asian (East)_women_id03940_00025_id01281_wavtolip,Fake,1,0.225,0,0
+Phase4A2_Fake_Asian (East)_women_id04066_00013_id03379_wavtolip,Fake,1,0.13,0,0
+Phase4A2_Fake_Asian (East)_women_id04144_00028_id02587_wavtolip,Fake,1,0.38,0,0
+Phase4A2_Fake_Asian (East)_women_id04414_00001_id02587_wavtolip,Fake,1,0.37,0,0
+Phase4A2_Fake_Asian (East)_women_id04701_00017_id01451_wavtolip,Fake,1,0.275,0,0
+Phase4A2_Fake_Asian (East)_women_id05576_00368_id01281_wavtolip,Fake,1,0.265,0,0
+Phase4A2_Fake_Asian (East)_women_id05620_00005_id03211_wavtolip,Fake,1,0.42,0,0
+Phase4A2_Fake_Asian (East)_women_id05844_00072_id01281_wavtolip,Fake,1,0.3,0,0
+Phase4A2_Fake_Asian (East)_women_id06060_00219_id05620_wavtolip,Fake,1,0.255,0,0
+Phase4A2_Fake_Asian (East)_women_id06066_00028_id03211_wavtolip,Fake,1,0.425,0,0
+Phase4A2_Fake_Asian (East)_women_id06158_00015_id03940_wavtolip,Fake,1,0.245,0,0
+Phase4A2_Fake_Asian (East)_women_id06225_00005_id03379_wavtolip,Fake,1,0.13,0,0
+Phase4A2_Fake_Caucasian (European)_men_id01123_00072_id03205_wavtolip,Fake,1,0.29,0,0
+Phase4A2_Fake_Caucasian (European)_men_id01126_00040_id01156_wavtolip,Fake,1,0.295,0,0
+Phase4A2_Fake_Caucasian (European)_men_id01156_00078_id01157_wavtolip,Fake,1,0.355,0,0
+Phase4A2_Fake_Caucasian (European)_men_id03205_00150_id01123_wavtolip,Fake,1,0.325,0,0
+Phase4A2_Fake_Caucasian (European)_women_id03589_00002_id03844_wavtolip,Fake,1,0.375,0,0
+Phase4A2_Fake_Caucasian (European)_women_id03620_00081_id03844_wavtolip,Fake,1,0.375,0,0
+Phase4A2_Fake_Caucasian (European)_women_id03651_00092_id03649_wavtolip,Fake,1,0.19,0,0
+Phase4A2_Fake_Caucasian (European)_women_id03716_00040_id03716_wavtolip,Fake,1,0.235,0,0
+Phase4A2_Fake_Caucasian (European)_women_id03816_00093_id03620_wavtolip,Fake,1,0.245,0,0
+Phase4A2_Fake_Caucasian (European)_women_id03844_00028_id03620_wavtolip,Fake,1,0.24,0,0
+Phase4A2_Fake_Asian (South)_men_id03344_00114_id04561_wavtolip,Fake,1,0.475,0,0
+Phase4A2_Fake_Asian (South)_men_id03599_00072_id03344_wavtolip,Fake,1,0.395,0,0
+Phase4A2_Fake_Asian (South)_men_id03945_00063_id03599_wavtolip,Fake,1,0.29,0,0
+Phase4A2_Fake_Asian (South)_men_id04526_00317_id03945_wavtolip,Fake,1,0.25,0,0
+Phase4A2_Fake_Asian (South)_men_id04554_00118_id03945_wavtolip,Fake,1,0.25,0,0
+Phase4A2_Fake_Asian (South)_men_id04560_00195_id03599_wavtolip,Fake,1,0.37,0,0
+Phase4A2_Fake_Asian (South)_men_id04561_00248_id04560_wavtolip,Fake,1,0.35,0,0
+Phase4A2_Fake_Asian (South)_men_id04562_00221_id04560_wavtolip,Fake,1,0.3,0,0
+Phase4A2_Fake_Asian (South)_men_id04601_00118_id03344_wavtolip,Fake,1,0.465,0,0
+Phase4A2_Fake_Asian (South)_men_id04928_00027_id04561_wavtolip,Fake,1,0.475,0,0
+Phase4A2_Fake_Asian (South)_women_id02089_00092_id02310_wavtolip,Fake,1,0.275,0,0
+Phase4A2_Fake_Asian (South)_women_id02310_00139_id03985_wavtolip,Fake,1,0.42,0,0
+Phase4A2_Fake_Asian (South)_women_id03559_00023_id03815_wavtolip,Fake,1,0.335,0,0
+Phase4A2_Fake_Asian (South)_women_id03815_00118_id02310_wavtolip,Fake,1,0.36,0,0
+Phase4A2_Fake_Asian (South)_women_id03897_00021_id03559_wavtolip,Fake,1,0.51,1,1
+Phase4A2_Fake_Asian (South)_women_id03985_00005_id04564_wavtolip,Fake,1,0.255,0,0
+Phase4A2_Fake_Asian (South)_women_id04070_00072_id02089_wavtolip,Fake,1,0.39,0,0
+Phase4A2_Fake_Asian (South)_women_id04490_00054_id04530_wavtolip,Fake,1,0.27,0,0
+Phase4A2_Fake_Asian (South)_women_id04529_00186_id03897_wavtolip,Fake,1,0.46,0,0
+Phase4A2_Fake_Asian (South)_women_id04530_00231_id03897_wavtolip,Fake,1,0.485,0,0
+Phase4A2_Fake_Asian (South)_women_id04564_00417_id02089_wavtolip,Fake,1,0.375,0,0
+Phase4A2_Fake_Asian (South)_women_id04582_00180_id04529_wavtolip,Fake,1,0.445,0,0
+Phase4A2_Fake_Asian (South)_women_id04583_00077_id03815_wavtolip,Fake,1,0.355,0,0
+Phase4A2_Fake_Asian (South)_women_id04927_00013_id04070_wavtolip,Fake,1,0.295,0,0
+Phase4A2_Fake_Asian (South)_women_id05434_00052_id03559_wavtolip,Fake,1,0.615,1,1
+Phase4A2_Fake_Asian (South)_women_id05435_00107_id04070_wavtolip,Fake,1,0.265,0,0
+Phase4A2_Fake_Asian (South)_women_id05478_00135_id06232_wavtolip,Fake,1,0.16,0,0
+Phase4A2_Fake_Asian (South)_women_id05845_00027_id02310_wavtolip,Fake,1,0.28,0,0
+Phase4A2_Fake_Asian (South)_women_id05931_00013_id02089_wavtolip,Fake,1,0.3,0,0
+Phase4A2_Fake_Asian (South)_women_id06232_00025_id02310_wavtolip,Fake,1,0.36,0,0
+Phase4A2_Fake_Asian (South)_women_id06254_00043_id03559_wavtolip,Fake,1,0.52,1,1
+Phase4A2_Fake_Asian (South)_women_id06268_00159_id02310_wavtolip,Fake,1,0.35,0,0
+Phase4A2_Fake_Asian (South)_women_id06343_00023_id02089_wavtolip,Fake,1,0.295,0,0

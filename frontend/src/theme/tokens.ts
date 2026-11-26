@@ -1,0 +1,81 @@
+export const tokens = {
+  colors: {
+    brand: {
+      primary: '#2563eb',
+      hover: '#1d4ed8',
+      light: '#eff6ff',
+      darkCyan: '#0084ff',
+      neonCyan: '#00e5ff',
+    },
+    verdict: {
+      flagged: {
+        label: 'Flagged for review',
+        hex: '#dc2626',
+        darkHex: '#f87171',
+        bgLight: '#fef2f2',
+        bgDark: 'rgba(239, 68, 68, 0.14)',
+        borderLight: '#fca5a5',
+        borderDark: 'rgba(248, 113, 113, 0.35)',
+      },
+      not_flagged: {
+        label: 'Not flagged',
+        hex: '#16a34a',
+        darkHex: '#4ade80',
+        bgLight: '#f0fdf4',
+        bgDark: 'rgba(34, 197, 94, 0.14)',
+        borderLight: '#86efac',
+        borderDark: 'rgba(74, 222, 128, 0.35)',
+      },
+      cannot_assess: {
+        label: 'Cannot assess',
+        hex: '#d97706',
+        darkHex: '#fbbf24',
+        bgLight: '#fffbeb',
+        bgDark: 'rgba(245, 158, 11, 0.14)',
+        borderLight: '#fcd34d',
+        borderDark: 'rgba(251, 191, 36, 0.35)',
+      },
+    },
+    surfaces: {
+      light: {
+        bg: '#ffffff',
+        secondary: '#f8fafc',
+        card: '#ffffff',
+        border: '#e2e8f0',
+        text: '#0f172a',
+        textMuted: '#64748b',
+      },
+      dark: {
+        bg: '#070c26',
+        secondary: '#0b1338',
+        card: '#0e1742',
+        border: 'rgba(255, 255, 255, 0.08)',
+        text: '#ffffff',
+        textMuted: '#94a3b8',
+      },
+    },
+  },
+  typography: {
+    fontBody: 'Inter, system-ui, sans-serif',
+    fontHeading: 'Outfit, Inter, sans-serif',
+    scale: {
+      heroDesktop: '3.5rem',
+      heroMobile: '2.25rem',
+      h2Desktop: '2.25rem',
+      h2Mobile: '1.75rem',
+      body: '1rem',
+      small: '0.875rem',
+      badge: '0.75rem',
+    },
+  },
+  radii: {
+    sm: '8px',
+    md: '12px',
+    lg: '16px',
+    pill: '9999px',
+  },
+  shadows: {
+    soft: '0 4px 20px -2px rgba(15, 23, 42, 0.06)',
+    glow: '0 0 25px rgba(0, 132, 255, 0.35)',
+  },
+} as const;

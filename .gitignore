@@ -1,10 +1,47 @@
-﻿venv/
+﻿# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & artifacts
 __pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend build
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.env
+.env.local
+
+# Heavy media / datasets
 *.mp4
 *.mov
 *.mkv
+*.avi
 *.wav
+*.mp3
+*.flac
+*.aac
+data/audio/
 data/audio_visual/
 data/original_sequences/
 data/manipulated_sequences/
 data/in_the_wild_real/
+data/transcoded/
+
+# Heavy weights (>50MB)
+data/syncnet_weights/
+*.pth
+*.pt
+*.model
+
+# OS files
+.DS_Store
+Thumbs.db

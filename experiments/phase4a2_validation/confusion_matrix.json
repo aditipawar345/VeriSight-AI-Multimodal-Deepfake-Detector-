@@ -1,0 +1,32 @@
+{
+  "TN": 99,
+  "FP": 51,
+  "FN": 56,
+  "TP": 94,
+  "total_real": 150,
+  "total_fake": 150,
+  "total_samples": 300,
+  "accuracy_pct": 64.33,
+  "accuracy_fraction": "193/300",
+  "recall_pct": 62.67,
+  "recall_fraction": "94/150",
+  "specificity_pct": 66.0,
+  "specificity_fraction": "99/150",
+  "precision_pct": 64.83,
+  "precision_fraction": "94/145",
+  "fpr_pct": 34.0,
+  "fpr_fraction": "51/150",
+  "fnr_pct": 37.33,
+  "fnr_fraction": "56/150",
+  "roc_auc": 0.7258,
+  "cm_matrix": [
+    [
+      99,
+      51
+    ],
+    [
+      56,
+      94
+    ]
+  ]
+}

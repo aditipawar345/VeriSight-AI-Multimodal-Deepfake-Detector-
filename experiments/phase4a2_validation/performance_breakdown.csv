@@ -1,0 +1,19 @@
+Slicing_Variable,Category,Sample_Count,Real_Count,Fake_Count,Accuracy,Recall_Wav2Lip,Specificity_Real,ROC_AUC
+Resolution,High-Res (>224),5,0,5,0.4,0.4,-,-
+Resolution,Standard 224x224,295,150,145,0.6475,0.6345,0.6513,0.7289
+Duration,Short (<5.0s),105,39,66,0.6762,0.697,0.5556,0.7496
+Duration,Medium (5.0-6.5s),95,37,58,0.5579,0.569,0.4444,0.6281
+Duration,Long (>6.5s),100,74,26,0.69,0.5769,0.8308,0.7617
+Lighting,Low (Dim),100,43,57,0.68,0.7193,0.6279,0.7499
+Lighting,Medium (Normal),100,50,50,0.61,0.66,0.6222,0.6866
+Lighting,High (Bright),100,57,43,0.64,0.4651,0.6567,0.7383
+Facial_Movement,Subtle Mouth Motion,100,64,36,0.65,0.5556,0.7377,0.7274
+Facial_Movement,Moderate Motion,100,53,47,0.6,0.4894,0.6066,0.6796
+Facial_Movement,Exaggerated Motion,100,33,67,0.68,0.7612,0.5152,0.725
+Demographics_Race,African,58,14,44,0.6379,0.5909,0.3793,0.7581
+Demographics_Race,Asian (East),47,11,36,0.5957,0.6111,0.3,0.7096
+Demographics_Race,Asian (South),52,19,33,0.7308,0.7576,0.619,0.7344
+Demographics_Race,Caucasian (American),76,49,27,0.5658,0.5926,0.7105,0.6497
+Demographics_Race,Caucasian (European),67,57,10,0.7015,0.5,0.8936,0.6982
+Demographics_Gender,men,147,77,70,0.6122,0.6286,0.6389,0.6828
+Demographics_Gender,women,153,73,80,0.6732,0.625,0.6386,0.7694

@@ -1,0 +1,7 @@
+Configuration,Num_Features,Accuracy,Balanced_Accuracy,Precision,Recall,F1_Score,ROC_AUC,FPR,FNR,Brier_Score
+Config A: Baseline (8 feats),8,0.6471,0.6471,0.6543,0.6235,0.6386,0.6749,0.3294,0.3765,0.2271
+Config B: Baseline + Landmark Dynamics (17 feats),17,0.6706,0.6706,0.6706,0.6706,0.6706,0.7264,0.3294,0.3294,0.2161
+Config C: Baseline + Temporal Motion (14 feats),14,0.6118,0.6118,0.6173,0.5882,0.6024,0.6811,0.3647,0.4118,0.2258
+Config D: Baseline + Facial Texture (14 feats),14,0.6471,0.6471,0.6667,0.5882,0.625,0.6655,0.2941,0.4118,0.2262
+Config E: Combined Video Features (29 feats),29,0.6706,0.6706,0.679,0.6471,0.6627,0.7366,0.3059,0.3529,0.2133
+Config F: Combined Video + AV Sync (33 feats),33,0.6235,0.6235,0.6265,0.6118,0.619,0.7221,0.3647,0.3882,0.2165

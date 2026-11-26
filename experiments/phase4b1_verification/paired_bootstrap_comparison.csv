@@ -1,0 +1,16 @@
+Comparison,Model_A,Model_B,Metric,Model_A_Estimate,Model_B_Estimate,Delta (A - B),Delta_SE,95% CI Lower,95% CI Upper,Empirical p-value,Statistically Significant
+Visual Config C vs Interaction Stacking,Visual Config C,Interaction Stacking,Accuracy,0.6433,0.64,0.0033,0.0209,-0.04,0.0433,0.9264,False
+Visual Config C vs Interaction Stacking,Visual Config C,Interaction Stacking,Wav2Lip Recall,0.6267,0.5467,0.08,0.0292,0.0245,0.14,0.0064,True
+Visual Config C vs Interaction Stacking,Visual Config C,Interaction Stacking,Authentic Specificity,0.66,0.7333,-0.0733,0.0286,-0.1316,-0.0195,0.0116,True
+Visual Config C vs Interaction Stacking,Visual Config C,Interaction Stacking,F1-Score,0.6373,0.6029,0.0343,0.0239,-0.0115,0.0818,0.1348,False
+Visual Config C vs Interaction Stacking,Visual Config C,Interaction Stacking,ROC-AUC,0.7258,0.7094,0.0163,0.0136,-0.0104,0.0432,0.2232,False
+Visual Config C vs Max Disjunction,Visual Config C,Max Disjunction,Accuracy,0.6433,0.6533,-0.01,0.016,-0.0433,0.02,0.5792,False
+Visual Config C vs Max Disjunction,Visual Config C,Max Disjunction,Wav2Lip Recall,0.6267,0.7133,-0.0867,0.0232,-0.1353,-0.044,0.0002,True
+Visual Config C vs Max Disjunction,Visual Config C,Max Disjunction,Authentic Specificity,0.66,0.5933,0.0667,0.0202,0.0305,0.1088,0.0002,True
+Visual Config C vs Max Disjunction,Visual Config C,Max Disjunction,F1-Score,0.6373,0.673,-0.0357,0.0172,-0.0712,-0.0038,0.0292,True
+Visual Config C vs Max Disjunction,Visual Config C,Max Disjunction,ROC-AUC,0.7258,0.7062,0.0195,0.014,-0.0083,0.047,0.1656,False
+Interaction Stacking vs Max Disjunction,Interaction Stacking,Max Disjunction,Accuracy,0.64,0.6533,-0.0133,0.0226,-0.0568,0.03,0.6016,False
+Interaction Stacking vs Max Disjunction,Interaction Stacking,Max Disjunction,Wav2Lip Recall,0.5467,0.7133,-0.1667,0.0306,-0.2288,-0.1103,0.0002,True
+Interaction Stacking vs Max Disjunction,Interaction Stacking,Max Disjunction,Authentic Specificity,0.7333,0.5933,0.14,0.0287,0.0854,0.2,0.0002,True
+Interaction Stacking vs Max Disjunction,Interaction Stacking,Max Disjunction,F1-Score,0.6029,0.673,-0.07,0.025,-0.1202,-0.0226,0.0024,True
+Interaction Stacking vs Max Disjunction,Interaction Stacking,Max Disjunction,ROC-AUC,0.7094,0.7062,0.0032,0.0039,-0.0046,0.0109,0.4072,False

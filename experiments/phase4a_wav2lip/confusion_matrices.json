@@ -1,0 +1,82 @@
+{
+  "Model A: Baseline (8 feats)": {
+    "TN": 57,
+    "FP": 28,
+    "FN": 32,
+    "TP": 53,
+    "cm_matrix": [
+      [
+        57,
+        28
+      ],
+      [
+        32,
+        53
+      ]
+    ]
+  },
+  "Model B: Landmark Dynamics (17 feats)": {
+    "TN": 57,
+    "FP": 28,
+    "FN": 28,
+    "TP": 57,
+    "cm_matrix": [
+      [
+        57,
+        28
+      ],
+      [
+        28,
+        57
+      ]
+    ]
+  },
+  "Model C: Combined Video (29 feats)": {
+    "TN": 59,
+    "FP": 26,
+    "FN": 30,
+    "TP": 55,
+    "cm_matrix": [
+      [
+        59,
+        26
+      ],
+      [
+        30,
+        55
+      ]
+    ]
+  },
+  "Model D: Strictly Nested Selected (14 feats)": {
+    "TN": 55,
+    "FP": 30,
+    "FN": 35,
+    "TP": 50,
+    "cm_matrix": [
+      [
+        55,
+        30
+      ],
+      [
+        35,
+        50
+      ]
+    ]
+  },
+  "Model E: Strictly Nested Ensemble (RF+GB 14 feats)": {
+    "TN": 60,
+    "FP": 25,
+    "FN": 34,
+    "TP": 51,
+    "cm_matrix": [
+      [
+        60,
+        25
+      ],
+      [
+        34,
+        51
+      ]
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "Exp A: Audio-Only": {
+    "TN": 62,
+    "FP": 23,
+    "FN": 32,
+    "TP": 53,
+    "cm_matrix": [
+      [
+        62,
+        23
+      ],
+      [
+        32,
+        53
+      ]
+    ]
+  },
+  "Exp B: Video-Only": {
+    "TN": 57,
+    "FP": 28,
+    "FN": 33,
+    "TP": 52,
+    "cm_matrix": [
+      [
+        57,
+        28
+      ],
+      [
+        33,
+        52
+      ]
+    ]
+  },
+  "Exp C: Audio + Video": {
+    "TN": 65,
+    "FP": 20,
+    "FN": 30,
+    "TP": 55,
+    "cm_matrix": [
+      [
+        65,
+        20
+      ],
+      [
+        30,
+        55
+      ]
+    ]
+  },
+  "Exp D: Audio + Video + Text": {
+    "TN": 63,
+    "FP": 22,
+    "FN": 30,
+    "TP": 55,
+    "cm_matrix": [
+      [
+        63,
+        22
+      ],
+      [
+        30,
+        55
+      ]
+    ]
+  },
+  "Exp E: Production 50-Feat": {
+    "TN": 63,
+    "FP": 22,
+    "FN": 32,
+    "TP": 53,
+    "cm_matrix": [
+      [
+        63,
+        22
+      ],
+      [
+        32,
+        53
+      ]
+    ]
+  },
+  "Exp F: Regularized Stacking": {
+    "TN": 63,
+    "FP": 22,
+    "FN": 21,
+    "TP": 64,
+    "cm_matrix": [
+      [
+        63,
+        22
+      ],
+      [
+        21,
+        64
+      ]
+    ]
+  },
+  "Exp G: Reliability-Aware Disjunctive": {
+    "TN": 44,
+    "FP": 41,
+    "FN": 11,
+    "TP": 74,
+    "cm_matrix": [
+      [
+        44,
+        41
+      ],
+      [
+        11,
+        74
+      ]
+    ]
+  },
+  "Exp F + Isotonic": {
+    "TN": 54,
+    "FP": 31,
+    "FN": 19,
+    "TP": 66,
+    "cm_matrix": [
+      [
+        54,
+        31
+      ],
+      [
+        19,
+        66
+      ]
+    ]
+  },
+  "Exp F + Platt": {
+    "TN": 61,
+    "FP": 24,
+    "FN": 22,
+    "TP": 63,
+    "cm_matrix": [
+      [
+        61,
+        24
+      ],
+      [
+        22,
+        63
+      ]
+    ]
+  },
+  "Exp G + Isotonic": {
+    "TN": 64,
+    "FP": 21,
+    "FN": 22,
+    "TP": 63,
+    "cm_matrix": [
+      [
+        64,
+        21
+      ],
+      [
+        22,
+        63
+      ]
+    ]
+  }
+}

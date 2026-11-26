@@ -1,0 +1,12 @@
+Category,Sample_Count,Ground_Truth,Exp A: Audio-Only,Exp B: Video-Only,Exp E: Production 50-Feat,Exp F: Regularized Stacking,Exp G: Reliability-Aware Disjunctive,Exp G + Isotonic
+CelebV-HQ (TalkingHead),25,Real,0.68,0.8,0.76,0.76,0.64,0.8
+TalkingHeadBench (AniPortraitAudio),4,Fake,0.25,1.0,0.5,1.0,1.0,1.0
+TalkingHeadBench (AniPortraitVideo),3,Fake,0.3333,0.6667,0.3333,0.6667,0.6667,0.6667
+TalkingHeadBench (EmoPortrait),2,Fake,0.5,0.5,0.5,1.0,1.0,1.0
+TalkingHeadBench (Hallo),5,Fake,0.6,0.8,0.6,0.6,0.8,0.6
+TalkingHeadBench (Hallo2),5,Fake,0.4,1.0,0.6,0.6,1.0,1.0
+TalkingHeadBench (LivePortrait),5,Fake,0.4,0.6,0.6,0.8,0.8,0.8
+TalkingHeadBench (additional_dataset),1,Fake,0.0,0.0,0.0,0.0,0.0,0.0
+audio_fake,40,Fake,0.925,0.5,0.85,0.9,1.0,0.85
+real,60,Real,0.75,0.6167,0.7333,0.7333,0.4667,0.7333
+video_fake,20,Fake,0.3,0.65,0.3,0.5,0.65,0.45

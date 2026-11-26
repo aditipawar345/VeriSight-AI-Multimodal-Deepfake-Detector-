@@ -1,0 +1,6 @@
+Model,Accuracy,Balanced_Accuracy,Precision,Recall,F1_Score,ROC_AUC,FPR,FNR,Brier_Score,Wav2Lip_Accuracy,Wav2Lip_Detected
+Model A: Baseline (8 feats),0.6471,0.6471,0.6543,0.6235,0.6386,0.6749,0.3294,0.3765,0.2271,0.7,14/20
+Model B: Landmark Dynamics (17 feats),0.6706,0.6706,0.6706,0.6706,0.6706,0.7264,0.3294,0.3294,0.2161,0.65,13/20
+Model C: Combined Video (29 feats),0.6706,0.6706,0.679,0.6471,0.6627,0.7366,0.3059,0.3529,0.2133,0.75,15/20
+Model D: Strictly Nested Selected (14 feats),0.6176,0.6176,0.625,0.5882,0.6061,0.7068,0.3529,0.4118,0.2306,0.5,10/20
+Model E: Strictly Nested Ensemble (RF+GB 14 feats),0.6529,0.6529,0.6711,0.6,0.6335,0.7188,0.2941,0.4,0.214,0.6,12/20
